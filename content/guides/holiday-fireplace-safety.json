@@ -1,0 +1,78 @@
+{
+ "title": "Holiday Fireplace Safety Tips For Christmas | Northmark",
+ "description": "How to use your fireplace safely over the holidays: what never to burn, stockings and decorations, ashes, guests and kids, gas fireplaces, and carbon monoxide.",
+ "url_slug": "holiday-fireplace-safety",
+ "published": true,
+ "order": 0,
+ "date": "2026-12-14",
+ "tag": "Guide · Holidays",
+ "short_title": "Holiday fireplace safety",
+ "h1": "Holiday Fireplace Safety: Enjoy The Fire Without The Risks",
+ "lead": "The holidays are when fireplaces get the most use: long evenings, a full house, decorations close to the hearth. A few simple habits keep it cosy and safe, and most of them cost nothing.",
+ "hero": {
+  "src": "/hero-fire.jpg",
+  "alt": "Gas fireplace with a white mantel and a hardwood floor in a GTA home"
+ },
+ "hero_caption": "A fireplace we serviced in the GTA. Over the holidays, what sits near the hearth matters as much as the chimney above it.",
+ "service": "fireplace",
+ "related": [
+  "fireplace",
+  "cleaning",
+  "inspection"
+ ],
+ "sections": [
+  {
+   "h2": "Before the first holiday fire",
+   "body": "<p>If the fireplace has not been swept this season, book it before the family arrives, not after. A full house and a fire that will not draw, or smoke coming into the room, is the worst time to find out. Our <a href=\"/guides/winter-chimney-safety-checklist\">winter chimney checklist</a> covers what you can look at yourself.</p><p>Test the smoke and carbon monoxide alarms, and make sure the fireplace screen or glass doors are in place and in good shape.</p>"
+  },
+  {
+   "h2": "What never goes in the fireplace",
+   "body": "<ul><li><b>Wrapping paper and gift boxes.</b> Glossy paper and cardboard burn very fast and very hot, throw burning pieces up the flue and can ignite creosote. Recycle them instead.</li><li><b>The Christmas tree.</b> Dry evergreen branches flare up almost explosively and leave sticky, resinous deposits in the flue.</li><li><b>Wreaths, garlands and pine boughs.</b> Same problem as the tree.</li><li><b>Painted, treated or engineered wood</b>, including old furniture and pallets.</li><li><b>Fire starters not made for fireplaces</b>, such as gasoline, lighter fluid or barbecue starter.</li></ul><p>Burn dry, seasoned hardwood, and keep the fires a size the fireplace was built for.</p>"
+  },
+  {
+   "h2": "Decorations, stockings and the mantel",
+   "body": "<p>Stockings, garlands and paper decorations on the mantel look right, but they sit just above the opening, where the heat rises. Take stockings down or move them aside before you light a fire, and keep anything that can burn at least a metre from the front of the fireplace: gifts, the tree, furniture, blankets and rugs.</p><p>If you use candles on the mantel, put them out before the fire is lit and never leave them burning with the fire unattended.</p>"
+  },
+  {
+   "h2": "Guests, kids and pets",
+   "body": "<p>A full house means more people moving around the hearth. Keep the screen closed whenever the fire is burning, and have one adult in charge of the fire for the evening. Never leave a fire burning when everyone goes to bed or leaves the house.</p><p>The glass front of a gas fireplace gets hot enough to burn a child's hand and stays hot for a while after it is turned off. A safety screen in front of the glass is worth having if small children are visiting.</p>"
+  },
+  {
+   "h2": "Ashes: the part people forget",
+   "body": "<p>Ashes can hold live embers for days after the fire looks dead. Shovel them into a metal container with a tight lid, carry it outside, and set it on the ground well away from the house, the deck, the garage and anything else that burns. Never put ashes in a cardboard box, a plastic bin or the garbage.</p>"
+  },
+  {
+   "h2": "Carbon monoxide and the closed-up house",
+   "body": "<p>In winter the house is sealed tight, and more people and a busier kitchen add to what the chimney has to draw out. Open the damper fully before lighting the fire and keep it open until the fire is completely out. If a carbon monoxide alarm sounds, or people feel headachy, dizzy or sick with no other explanation, get everyone outside and call 911.</p><p>In Ontario, homes with a fireplace need a carbon monoxide alarm next to each sleeping area, and from January 1, 2026 on every storey as well.</p>"
+  },
+  {
+   "h2": "Gas fireplaces over the holidays",
+   "body": "<p>Gas fireplaces are easy to forget about, but they need the same attention to the vent. A blocked vent, a pilot that keeps going out, a yellow, lazy flame or soot on the glass are signs to have it checked before you use it again. See <a href=\"/fireplace-repair-toronto\">fireplace repair</a> and <a href=\"/gas-fireplace-burner-installation\">gas fireplace burner installation</a>.</p>"
+  },
+  {
+   "h2": "Booking before the holidays",
+   "body": "<p>We work every day, {{site.hours}}, weekends included, across Toronto and the GTA, from <a href=\"/chimney-services-hamilton\">Hamilton</a> and <a href=\"/chimney-services-milton\">Milton</a> to <a href=\"/chimney-services-whitby\">Whitby</a> and <a href=\"/chimney-services-ajax\">Ajax</a>, and north to <a href=\"/chimney-services-aurora\">Aurora</a>, <a href=\"/chimney-services-thornhill\">Thornhill</a> and <a href=\"/chimney-services-woodbridge\">Woodbridge</a>. The inspection is free, and this winter a standard sweep is {{site.offer_price}}. See <a href=\"/chimney-cleaning-toronto\">chimney cleaning</a>.</p>"
+  }
+ ],
+ "faq_heading": "Holiday Fireplace Questions",
+ "faq": [
+  {
+   "q": "Can I burn wrapping paper in the fireplace?",
+   "a": "No. Wrapping paper burns hot and fast, sends burning pieces up the chimney and can ignite creosote in the flue. Many papers are also coated or printed with inks you do not want to breathe. Recycle it."
+  },
+  {
+   "q": "Is it safe to hang stockings on the mantel?",
+   "a": "Yes, as long as they come down or are moved aside before you light a fire. The mantel is directly above the opening, where the heat is strongest."
+  },
+  {
+   "q": "How long should I wait before closing the damper?",
+   "a": "Until the fire is completely out and the ashes are cold, often the next morning. Closing it on glowing embers sends smoke and carbon monoxide into the house."
+  },
+  {
+   "q": "We are hosting for the holidays and the fireplace has not been swept this year. Is that a problem?",
+   "a": "It depends on how much it was used last season and what is in the flue. If you are not sure, book the free inspection before your guests arrive. You will see photos of the inside of the flue and know whether it needs a sweep."
+  }
+ ],
+ "cta_heading": "Hosting This Year? Get The Fireplace Checked First",
+ "cta_lead": "Book the free inspection before your guests arrive. Photos of the flue, the price in writing, and the {{site.offer_price}} winter sweep if it needs one."
+}

@@ -23,17 +23,17 @@
    "li-8": "<a href=\"/chimney-maintenance-toronto\">Chimney Maintenance</a>",
    "li-9": "<a href=\"/fireplace-repair-toronto\">Fireplace Repair</a>",
    "p-4": "Where We Work",
-   "li-10": "Toronto",
+   "li-10": "<a href=\"/chimney-sweep-toronto\">Toronto</a>",
    "li-11": "York",
    "li-12": "<a href=\"/chimney-services-east-york\">East York</a>",
    "li-13": "<a href=\"/chimney-services-north-york\">North York</a>",
    "li-14": "<a href=\"/chimney-services-scarborough\">Scarborough</a>",
    "li-15": "<a href=\"/chimney-services-etobicoke\">Etobicoke</a>",
    "li-16": "<a href=\"/chimney-services-mississauga\">Mississauga</a>",
-   "li-17": "Brampton",
+   "li-17": "<a href=\"/chimney-services-brampton\">Brampton</a>",
    "li-18": "<a href=\"/chimney-services-vaughan\">Vaughan</a>",
    "li-19": "Concord",
-   "li-20": "Thornhill",
+   "li-20": "<a href=\"/chimney-services-thornhill\">Thornhill</a>",
    "li-21": "<a href=\"/chimney-services-richmond-hill\">Richmond Hill</a>",
    "li-22": "<a href=\"/chimney-services-markham\">Markham</a>",
    "p-5": "Northmark",
@@ -45,7 +45,8 @@
    "li-28": "<a href=\"/#areas\">Service Areas</a>",
    "p-6": "Leave your details and we call you back. No obligation.",
    "btn": "Book a free inspection",
-   "t": "© Northmark Chimney · Toronto & the GTA"
+   "t": "© Northmark Chimney · Toronto & the GTA",
+   "li-29": "<a href=\"/#areas\">All service areas</a>"
   },
   "popup": {
    "img": {

@@ -170,11 +170,11 @@
   "btn-3": "All case studies"
  },
  "areas": {
-  "t": "Service Area",
+  "t": "Areas We Serve",
   "p": "<a class=\"xl\" href=\"{{site.google_profile}}\" target=\"_blank\" rel=\"noopener\">Open Northmark On Google Maps</a><a class=\"xl\" href=\"{{site.google_profile}}\" target=\"_blank\" rel=\"noopener\">See Our Google Reviews</a>",
   "h2": "Serving Homeowners Across Toronto & The GTA",
   "p-2": "Northmark is a local chimney company. We work across Toronto and the GTA, from Hamilton and Burlington to Oshawa and Clarington, and north to Orangeville, Bradford and Barrie, every day of the week, {{site.hours}}. The inspection visit to your home is free.",
-  "li": "Toronto",
+  "li": "<a href=\"/chimney-sweep-toronto\">Toronto</a>",
   "li-2": "York",
   "li-3": "<a href=\"/chimney-services-east-york\">East York</a>",
   "li-4": "<a href=\"/chimney-services-north-york\">North York</a>",
@@ -189,7 +189,8 @@
   "li-13": "<a href=\"/chimney-services-markham\">Markham</a>",
   "p-3": "<b>Also serving:</b> <a href=\"/chimney-services-oakville\">Oakville</a> · <a href=\"/chimney-services-burlington\">Burlington</a> · <a href=\"/chimney-services-hamilton\">Hamilton</a> · <a href=\"/chimney-services-milton\">Milton</a> · <a href=\"/chimney-services-halton-hills\">Halton Hills</a> · <a href=\"/chimney-services-caledon\">Caledon</a> · <a href=\"/chimney-services-orangeville\">Orangeville</a> · <a href=\"/chimney-services-ajax\">Ajax</a> · <a href=\"/chimney-services-pickering\">Pickering</a> · <a href=\"/chimney-services-whitby\">Whitby</a> · <a href=\"/chimney-services-oshawa\">Oshawa</a> · Clarington · <a href=\"/chimney-services-newmarket\">Newmarket</a> · <a href=\"/chimney-services-aurora\">Aurora</a> · <a href=\"/chimney-services-king-city\">King City</a> · <a href=\"/chimney-services-stouffville\">Stouffville</a> · <a href=\"/chimney-services-woodbridge\">Woodbridge</a> · <a href=\"/chimney-services-bradford\">Bradford</a> · <a href=\"/chimney-services-innisfil\">Innisfil</a> · <a href=\"/chimney-services-barrie\">Barrie</a> · Uxbridge",
   "p-4": "Not sure if we service your area? <a href=\"tel:{{site.phone_tel}}\">Give us a call.</a>",
-  "btn": "Book my free inspection"
+  "btn": "Book my free inspection",
+  "p-5": "<b>Toronto neighbourhoods:</b> <a href=\"/chimney-services-the-beaches\">The Beaches</a> · <a href=\"/chimney-services-riverdale-leslieville\">Riverdale &amp; Leslieville</a> · <a href=\"/chimney-services-danforth-greektown\">Danforth</a> · <a href=\"/chimney-services-cabbagetown-corktown\">Cabbagetown &amp; Corktown</a> · <a href=\"/chimney-services-leaside-davisville\">Leaside &amp; Davisville</a> · <a href=\"/chimney-services-forest-hill-rosedale\">Forest Hill &amp; Rosedale</a> · <a href=\"/chimney-services-annex-seaton-village\">The Annex</a> · <a href=\"/chimney-services-high-park-roncesvalles\">High Park &amp; Roncesvalles</a> · <a href=\"/chimney-services-bloor-west-swansea\">Bloor West &amp; Swansea</a> · <a href=\"/chimney-services-mimico-new-toronto\">Mimico &amp; New Toronto</a>"
  },
  "faq": {
   "h2": "Questions Homeowners Ask Before They Call",

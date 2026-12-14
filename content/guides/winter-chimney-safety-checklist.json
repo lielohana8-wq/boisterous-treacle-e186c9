@@ -1,0 +1,74 @@
+{
+ "title": "Is Your Chimney Safe For Winter? A GTA Homeowner's Checklist",
+ "description": "A winter chimney checklist for GTA homeowners: what to check before the first fire, warning signs, alarms, firewood, and when to book a sweep.",
+ "url_slug": "winter-chimney-safety-checklist",
+ "published": true,
+ "order": 0,
+ "date": "2026-12-14",
+ "tag": "Guide · Winter",
+ "short_title": "Winter chimney checklist",
+ "h1": "Is Your Chimney Safe For Winter? A Checklist Before You Light The Fire",
+ "lead": "The first cold weekend is when most fireplaces in the GTA get lit for the first time in months. Here is what to check before you do, what you can safely look at yourself, and the signs that mean the fireplace should stay off until a technician has looked.",
+ "hero": {
+  "src": "/g-06.jpg",
+  "alt": "Tall brick chimney with a stainless cap, seen from the roof of a GTA house"
+ },
+ "hero_caption": "A Northmark job in the GTA. Most of what decides whether a chimney is safe is up top or inside the flue, where you cannot see it from the living room.",
+ "service": "inspection",
+ "related": [
+  "inspection",
+  "cleaning",
+  "caps"
+ ],
+ "sections": [
+  {
+   "h2": "Why winter is when problems show up",
+   "body": "<p>A chimney that sat unused from April to November has had seven months for things to change. Birds and squirrels nest in uncapped flues, leaves and twigs collect on the smoke shelf, and a summer of rain can loosen mortar or crack a crown. None of it is visible until the first fire, when the smoke either goes up the flue or comes back into the room.</p><p>Winter also asks more of the chimney. Fires burn longer and more often, the flue is colder at the start of every fire, and the house is closed up, so any smoke or carbon monoxide that escapes has nowhere to go.</p>"
+  },
+  {
+   "h2": "What you can check yourself",
+   "body": "<ul><li><b>The damper.</b> Open and close it. It should move freely and seal when closed. A damper that is stuck shut, rusted through or missing its handle is a reason to wait.</li><li><b>The firebox.</b> With a flashlight, look for cracked or missing firebrick and gaps in the mortar between the bricks. Cracks at the back wall let heat reach whatever is behind it.</li><li><b>The flue, as far as you can see.</b> Shine the light up past the open damper. Black powder is normal. Shiny, tar-like coating, debris or a nest is not. See <a href=\"/guides/creosote-explained\">creosote explained</a>.</li><li><b>The top, from the ground.</b> Stand back far enough to see the chimney. Look for a missing or bent cap, leaning brick, missing mortar, or white staining on the brick. Do not go up on a roof in winter; ice and snow make it dangerous.</li><li><b>Inside the house.</b> Look at the ceiling and walls next to the chimney, upstairs and in the attic if you can get there safely. A brown water stain near the chimney usually means water is getting in at the top. See <a href=\"/guides/signs-your-chimney-is-leaking\">signs your chimney is leaking</a>.</li></ul>"
+  },
+  {
+   "h2": "Signs the fireplace should stay off",
+   "body": "<ul><li>Smoke comes into the room when the fire is lit, or the fire will not draw.</li><li>A strong smell of smoke or tar in the house when the fireplace is not in use.</li><li>Flakes of tile, brick or mortar falling into the firebox.</li><li>You have ever heard a loud roaring from the chimney, or seen flames or heavy smoke from the top. That can be a chimney fire, and it often cracks the flue liner.</li><li>The fireplace has not been used or inspected in more than a year, or you just bought the house. See <a href=\"/guides/buying-a-house-with-a-fireplace-toronto\">buying a house with a fireplace</a>.</li></ul><p>Any one of these is a reason to have the flue inspected before the next fire. The inspection is free and includes camera photos of the inside of the flue.</p>"
+  },
+  {
+   "h2": "Smoke and carbon monoxide alarms",
+   "body": "<p>A fireplace or any fuel-burning appliance means the house needs working carbon monoxide alarms. In Ontario, a carbon monoxide alarm is required next to each sleeping area, and from January 1, 2026 on every storey of the home as well. Ontario also requires a working smoke alarm on every storey and outside sleeping areas.</p><p>Test the alarms before the heating season, replace the batteries once a year, and replace the alarms themselves when they reach the age the manufacturer gives. A carbon monoxide alarm does not replace a sound chimney; it tells you when something has already gone wrong.</p>"
+  },
+  {
+   "h2": "Firewood and how you burn",
+   "body": "<p>Burn only dry, seasoned hardwood: split, stacked off the ground and covered on top for at least a full summer. Wet wood burns cool and smoky and builds creosote fast. Keep the woodpile outside, away from the house, and bring in only what you will burn that day.</p><p>Build smaller, hotter fires rather than one big fire choked down to last the night. Never use gasoline, lighter fluid or barbecue starter to light a fireplace, and never burn painted or treated wood, cardboard boxes or plastic.</p>"
+  },
+  {
+   "h2": "When to book a sweep",
+   "body": "<p>Once a year for a fireplace you use regularly, ideally before the heating season. If you missed the fall, book before you light it rather than after a few fires. A sweep also gives the technician a full look at the flue, the cap, the crown and the flashing, so small problems are found while they are still small. See <a href=\"/chimney-cleaning-toronto\">chimney cleaning</a> and <a href=\"/chimney-inspection-toronto\">chimney inspection</a>.</p><p>This winter, a standard sweep is {{site.offer_price}} with the inspection included. We work every day, {{site.hours}}, weekends included.</p>"
+  },
+  {
+   "h2": "Where we work",
+   "body": "<p>Northmark serves homeowners across Toronto and the GTA, including <a href=\"/chimney-services-mississauga\">Mississauga</a>, <a href=\"/chimney-services-brampton\">Brampton</a>, <a href=\"/chimney-services-vaughan\">Vaughan</a>, <a href=\"/chimney-services-richmond-hill\">Richmond Hill</a>, <a href=\"/chimney-services-markham\">Markham</a>, <a href=\"/chimney-services-oakville\">Oakville</a>, <a href=\"/chimney-services-burlington\">Burlington</a>, <a href=\"/chimney-services-pickering\">Pickering</a>, <a href=\"/chimney-services-oshawa\">Oshawa</a>, <a href=\"/chimney-services-newmarket\">Newmarket</a> and <a href=\"/chimney-services-barrie\">Barrie</a>. See the <a href=\"/#areas\">full service area</a>.</p>"
+  }
+ ],
+ "faq_heading": "Winter Chimney Questions",
+ "faq": [
+  {
+   "q": "Is it too late to get my chimney swept in December or January?",
+   "a": "No. A sweep in mid-winter is better than another season of fires on a dirty flue. If you have been using the fireplace, let it go out and cool down completely before the visit."
+  },
+  {
+   "q": "Can I use my fireplace if I have never had it inspected?",
+   "a": "It is safer not to until the flue has been looked at, especially in a house you bought recently. Problems like a cracked liner or a blocked flue cannot be seen from the room. The inspection is free."
+  },
+  {
+   "q": "Does a gas fireplace need a winter check too?",
+   "a": "Yes. A gas fireplace does not produce creosote, but its venting can be blocked by nests or debris, and the exhaust needs a clear path out. Have it checked before the heating season."
+  },
+  {
+   "q": "Should I close the damper when the fireplace is not in use?",
+   "a": "Yes, once the fire is completely out and the ashes are cold. An open damper lets warm air out of the house all winter. Never close it while there are still glowing embers, because the smoke and carbon monoxide then come into the room."
+  }
+ ],
+ "cta_heading": "Want A Technician To Check It Before Your Next Fire?",
+ "cta_lead": "Book the free inspection. You see the camera photos of your flue, you get the price in writing, and the {{site.offer_price}} winter sweep is there if it needs one."
+}
