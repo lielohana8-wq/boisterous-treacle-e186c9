@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "title": "Chimney Sweep Brampton | Inspection & Repair | Northmark",
+  "description": "Chimney sweep, inspection and repair in Brampton, including Bramalea and Heart Lake. {{site.offer_price}} winter sweep, free inspection at your home, price before any work."
+ },
+ "hero": {
+  "t": "Brampton",
+  "h1": "Chimney Sweep And Repair In Brampton",
+  "p": "Chimney sweeping, inspection and repair for Brampton homes, from older Bramalea brick to newer houses in Springdale and Castlemore. The inspection visit is free, you see photos of what we find, and you get the price before anything starts.",
+  "btn": "Book my free inspection",
+  "t-2": "<b>Free 19-point inspection at your home</b> — a real look, then a price on the spot",
+  "t-3": "<b>Camera photos you keep</b> — you see what we see, before any work",
+  "t-4": "<b>Open every day</b> — {{site.hours}}, Saturdays and Sundays included",
+  "img": {
+   "src": "/popup-chimney.jpg",
+   "alt": "Brick chimney with repointed joints, a sealed crown and a new stainless cap, finished by Northmark"
+  }
+ },
+ "job": {
+  "img": {
+   "src": "/g-01.jpg",
+   "alt": "Brick chimney with a rebuilt crown and a new cap, finished by Northmark"
+  },
+  "cap": "Crown and brick rebuild<span>Northmark · GTA</span>",
+  "h2": "Chimneys In Brampton",
+  "p": "Brampton has two very different kinds of chimney. Many homes in Bramalea and around downtown are from the 1960s and 70s and have full brick chimneys that have been through decades of winters. Much of Springdale, Mount Pleasant and Castlemore is newer, where the fireplace is often gas and vents through a liner, a direct vent or a factory-built chimney.",
+  "p-2": "The photo is a Northmark job in the GTA: a crown and brick rebuild with a new cap. If your chimney in Brampton has a similar problem, the visit starts the same way: we come out, look at it, and tell you what it needs and what it costs.",
+  "btn": "Book my free inspection",
+  "btn-2": "About Chimney Repair"
+ },
+ "svc": {
+  "h2": "Chimney Services For Brampton Homes",
+  "p": "What we are asked for most here. Every job starts with the free inspection.",
+  "img": {
+   "src": "/ba-caps-after.jpg",
+   "alt": "Brick chimney with a stainless chimney cap installed"
+  },
+  "h3": "Chimney Caps",
+  "p-2": "<b>Fixes</b>Rain, snow and animals getting into an open flue.",
+  "p-3": "A cap sized to your flue, not one-size-fits-all.",
+  "img-2": {
+   "src": "/about-van.jpg",
+   "alt": "Brick chimney with a cap on a GTA home"
+  },
+  "h3-2": "Chimney Liners",
+  "p-4": "<b>Fixes</b>A cracked, damaged or missing flue liner.",
+  "p-5": "Heat and smoke vented the way they should be.",
+  "img-3": {
+   "src": "/svc-cleaning.jpg",
+   "alt": "Fireplace after a Northmark chimney sweep, floor clean"
+  },
+  "h3-3": "Chimney Cleaning",
+  "p-6": "<b>Fixes</b>Soot and creosote building up in the flue.",
+  "p-7": "A cleaner-burning fireplace, and no mess left behind.",
+  "p-8": "Also in Brampton: ",
+  "li": "<a href=\"/chimney-inspection-toronto\">Chimney Inspection</a>",
+  "li-2": "<a href=\"/chimney-repair-toronto\">Chimney Repair</a>",
+  "li-3": "<a href=\"/chimney-masonry-repair-toronto\">Masonry &amp; Tuckpointing</a>",
+  "li-4": "<a href=\"/chimney-flashing-toronto\">Flashing &amp; Waterproofing</a>",
+  "li-5": "<a href=\"/chimney-maintenance-toronto\">Chimney Maintenance</a>",
+  "li-6": "<a href=\"/fireplace-repair-toronto\">Fireplace Repair</a>"
+ },
+ "faq": {
+  "h2": "Questions From Brampton",
+  "p": "Anything else — call <a href=\"tel:{{site.phone_tel}}\" style=\"font-weight:800;color:var(--ink);white-space:nowrap\">{{site.phone}}</a>.",
+  "q": "Do you charge to come out to Brampton?",
+  "p-2": "No. The inspection visit is free, at your home. A technician looks at the chimney, shows you what they found, and gives you a price on the spot. You decide from there.",
+  "q-2": "How soon can you get to Brampton?",
+  "p-3": "Call {{site.phone}} and we will give you the earliest real slot for your area. We work every day, {{site.hours}}.",
+  "q-3": "My house in Brampton is fairly new. Does the chimney still need a check?",
+  "p-4": "Yes. A newer chimney is less likely to need masonry work, but caps, vents, liners and flashing still wear, and a wood-burning fireplace builds up creosote no matter how old the house is. The free inspection tells you what, if anything, it needs.",
+  "q-4": "How much does a chimney sweep cost in Brampton?",
+  "p-5": "This winter a standard chimney sweep is {{site.offer_price}}, with the 19-point inspection included. Repairs are priced after the free inspection, once we have seen the chimney. Call and we will confirm the price for your chimney before booking.",
+  "q-5": "Do you do both wood-burning and gas fireplaces?",
+  "p-6": "Yes. They need different attention, so tell us which you have when you call and we will send the right person.",
+  "q-6": "Will the sweep make a mess in my house?",
+  "p-7": "No. Floors and the fireplace area are covered before any tool comes out, the vacuum runs while we sweep, and the area is left the way we found it, or cleaner.",
+  "q-7": "Do you work Saturdays and Sundays?",
+  "p-8": "Yes. Every day, {{site.hours}}, at the same price as a weekday.",
+  "q-8": "What chimney work do you do in Brampton?",
+  "p-9": "The same as everywhere we work: cleaning, inspections, repairs, caps, liners, masonry and tuckpointing, flashing, maintenance and fireplace repair. Every job starts with the free inspection."
+ },
+ "near": {
+  "h2": "Nearby Areas We Serve",
+  "p": "We also work across Peel Region and the nearby areas below. Not on the list? Call and ask.",
+  "p-2": "<a class=\"xl\" href=\"{{site.google_profile}}\" target=\"_blank\" rel=\"noopener\" style=\"color:#fff\">Open Northmark On Google Maps</a>"
+ },
+ "book": {
+  "h2": "Book In Brampton",
+  "p": "Tell us what is going on with your chimney and we will come and look at it, free.",
+  "p-2": "Every Day {{site.hours}}. If we miss your call, we call right back."
+ },
+ "local": {
+  "h2": "What To Watch For On Brampton Chimneys",
+  "p": "What tends to need attention on chimneys like the ones in Brampton. Every visit starts with the same free inspection, so you know which of these applies to yours.",
+  "h3": "Crowns On Older Brick",
+  "p-2": "On 1960s and 70s brick chimneys the concrete crown on top is often the first thing to crack. Water gets in, freezes and pushes the brick apart from the top down.",
+  "h3-2": "Gas Fireplace Venting",
+  "p-3": "A gas fireplace still needs its vent and liner checked. A loose cap, a blocked vent or a damaged liner can send exhaust the wrong way.",
+  "h3-3": "Open Flues And Animals",
+  "p-4": "An uncapped flue lets in rain, birds and raccoons. A cap sized to the flue keeps them out and stops water running straight down the inside."
+ }
+}

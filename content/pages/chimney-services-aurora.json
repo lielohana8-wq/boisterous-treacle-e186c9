@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "title": "Chimney Sweep Aurora | Inspection & Repair | Northmark",
+  "description": "Chimney sweep, inspection and repair in Aurora, including Aurora Village. {{site.offer_price}} winter sweep, free inspection at your home, price before any work."
+ },
+ "hero": {
+  "t": "Aurora",
+  "h1": "Chimney Sweep And Repair In Aurora",
+  "p": "Chimney sweeping, inspection and repair for Aurora homes, from the older streets near Yonge to Aurora Highlands, the Hills of St. Andrew and Bayview Northeast. The inspection visit is free, you see photos, and you get the price before any work.",
+  "btn": "Book my free inspection",
+  "t-2": "<b>Free 19-point inspection at your home</b> — a real look, then a price on the spot",
+  "t-3": "<b>Camera photos you keep</b> — you see what we see, before any work",
+  "t-4": "<b>Open every day</b> — {{site.hours}}, Saturdays and Sundays included",
+  "img": {
+   "src": "/popup-chimney.jpg",
+   "alt": "Brick chimney with repointed joints, a sealed crown and a new stainless cap, finished by Northmark"
+  }
+ },
+ "job": {
+  "img": {
+   "src": "/g-05.jpg",
+   "alt": "New stainless chimney cap and sealed crown"
+  },
+  "cap": "Cap and crown seal<span>Northmark · GTA</span>",
+  "h2": "Chimneys In Aurora",
+  "p": "Aurora's older homes are close to Yonge Street, with brick chimneys that have been through many winters. Aurora Highlands and the Hills of St. Andrew have larger homes from the 1970s and 80s, often with big masonry chimneys, and the newer neighbourhoods to the east mostly have gas fireplaces.",
+  "p-2": "The photo is a Northmark job in the GTA: a new stainless cap and a sealed crown. If your chimney in Aurora has a similar problem, the visit starts the same way: we come out, look at it, and tell you what it needs and what it costs.",
+  "btn": "Book my free inspection",
+  "btn-2": "About Chimney Caps"
+ },
+ "svc": {
+  "h2": "Chimney Services For Aurora Homes",
+  "p": "What we are asked for most here. Every job starts with the free inspection.",
+  "img": {
+   "src": "/ba-caps-after.jpg",
+   "alt": "Brick chimney with a stainless chimney cap installed"
+  },
+  "h3": "Chimney Caps",
+  "p-2": "<b>Fixes</b>Rain, snow and animals getting into an open flue.",
+  "p-3": "A cap sized to your flue, not one-size-fits-all.",
+  "img-2": {
+   "src": "/about-van.jpg",
+   "alt": "Brick chimney with a cap on a GTA home"
+  },
+  "h3-2": "Chimney Liners",
+  "p-4": "<b>Fixes</b>A cracked, damaged or missing flue liner.",
+  "p-5": "Heat and smoke vented the way they should be.",
+  "img-3": {
+   "src": "/svc-cleaning.jpg",
+   "alt": "Fireplace after a Northmark chimney sweep, floor clean"
+  },
+  "h3-3": "Chimney Cleaning",
+  "p-6": "<b>Fixes</b>Soot and creosote building up in the flue.",
+  "p-7": "A cleaner-burning fireplace, and no mess left behind.",
+  "p-8": "Also in Aurora: ",
+  "li": "<a href=\"/chimney-inspection-toronto\">Chimney Inspection</a>",
+  "li-2": "<a href=\"/chimney-repair-toronto\">Chimney Repair</a>",
+  "li-3": "<a href=\"/chimney-masonry-repair-toronto\">Masonry &amp; Tuckpointing</a>",
+  "li-4": "<a href=\"/chimney-flashing-toronto\">Flashing &amp; Waterproofing</a>",
+  "li-5": "<a href=\"/chimney-maintenance-toronto\">Chimney Maintenance</a>",
+  "li-6": "<a href=\"/fireplace-repair-toronto\">Fireplace Repair</a>"
+ },
+ "faq": {
+  "h2": "Questions From Aurora",
+  "p": "Anything else — call <a href=\"tel:{{site.phone_tel}}\" style=\"font-weight:800;color:var(--ink);white-space:nowrap\">{{site.phone}}</a>.",
+  "q": "Do you charge to come out to Aurora?",
+  "p-2": "No. The inspection visit is free, at your home. A technician looks at the chimney, shows you what they found, and gives you a price on the spot. You decide from there.",
+  "q-2": "How soon can you get to Aurora?",
+  "p-3": "Call {{site.phone}} and we will give you the earliest real slot for your area. We work every day, {{site.hours}}.",
+  "q-3": "Do you work on the larger chimneys in Aurora Highlands and the Hills of St. Andrew?",
+  "p-4": "Yes. We inspect, sweep and repair large masonry chimneys, including multi-flue caps, crowns and tuckpointing. We look first and price only what the chimney needs.",
+  "q-4": "How much does a chimney sweep cost in Aurora?",
+  "p-5": "This winter a standard chimney sweep is {{site.offer_price}}, with the 19-point inspection included. Repairs are priced after the free inspection, once we have seen the chimney. Call and we will confirm the price for your chimney before booking.",
+  "q-5": "Do you do both wood-burning and gas fireplaces?",
+  "p-6": "Yes. They need different attention, so tell us which you have when you call and we will send the right person.",
+  "q-6": "Will the sweep make a mess in my house?",
+  "p-7": "No. Floors and the fireplace area are covered before any tool comes out, the vacuum runs while we sweep, and the area is left the way we found it, or cleaner.",
+  "q-7": "Do you work Saturdays and Sundays?",
+  "p-8": "Yes. Every day, {{site.hours}}, at the same price as a weekday.",
+  "q-8": "What chimney work do you do in Aurora?",
+  "p-9": "The same as everywhere we work: cleaning, inspections, repairs, caps, liners, masonry and tuckpointing, flashing, maintenance and fireplace repair. Every job starts with the free inspection."
+ },
+ "near": {
+  "h2": "Nearby Areas We Serve",
+  "p": "We also work across York Region and the nearby areas below. Not on the list? Call and ask.",
+  "p-2": "<a class=\"xl\" href=\"{{site.google_profile}}\" target=\"_blank\" rel=\"noopener\" style=\"color:#fff\">Open Northmark On Google Maps</a>"
+ },
+ "book": {
+  "h2": "Book In Aurora",
+  "p": "Tell us what is going on with your chimney and we will come and look at it, free.",
+  "p-2": "Every Day {{site.hours}}. If we miss your call, we call right back."
+ },
+ "local": {
+  "h2": "What To Watch For On Aurora Chimneys",
+  "p": "What tends to need attention on chimneys like Aurora's. The free inspection tells you which of these applies to your home.",
+  "h3": "Large Masonry Chimneys",
+  "p-2": "Bigger chimneys have more brick, more mortar and more crown exposed to the weather. Tuckpointing and crown repair keep them sound.",
+  "h3-2": "Multi-Flue Caps",
+  "p-3": "Chimneys with two or more flues need every flue capped. A full-width cap covers them all and keeps animals and rain out.",
+  "h3-3": "Dampers And Fireboxes",
+  "p-4": "Wood-burning fireplaces in older homes often need a damper repair or firebox work as much as a sweep."
+ }
+}
