@@ -23,8 +23,13 @@ def load(path):
     with open(path, encoding="utf-8") as f: return json.load(f)
 
 
+def esc_attr(v, quote=True):
+    """Escape for HTML; unescape first so a value already written as &amp; is not escaped twice."""
+    return html.escape(html.unescape(str(v)), quote=quote)
+
+
 def esc_text(v):
-    return html.escape(str(v), quote=False)
+    return esc_attr(v, quote=False)
 
 
 def esc_html(v):
@@ -163,9 +168,9 @@ def fill_slots(tpl, page_values):
         v = lookup(key)
         if not isinstance(v, dict): return tag
         src = v.get("src") or orig; alt = v.get("alt", "")
-        tag = re.sub(r' src="[^"]*"', ' src="%s"' % html.escape(src, quote=True), tag, count=1)
-        if re.search(r' alt="[^"]*"', tag): tag = re.sub(r' alt="[^"]*"', ' alt="%s"' % html.escape(alt, quote=True), tag, count=1)
-        else: tag = tag.replace("<img", '<img alt="%s"' % html.escape(alt, quote=True), 1)
+        tag = re.sub(r' src="[^"]*"', ' src="%s"' % esc_attr(src, quote=True), tag, count=1)
+        if re.search(r' alt="[^"]*"', tag): tag = re.sub(r' alt="[^"]*"', ' alt="%s"' % esc_attr(alt, quote=True), tag, count=1)
+        else: tag = tag.replace("<img", '<img alt="%s"' % esc_attr(alt, quote=True), 1)
         if src != orig:  # a new photo: the responsive variants of the old one no longer apply
             tag = re.sub(r' srcset="[^"]*"', "", tag); tag = re.sub(r' sizes="[^"]*"', "", tag)
         return tag
@@ -185,7 +190,7 @@ def fill_tokens(s):
 def cs_card(q, feat=False):
     return ('<a class="cs%s" href="/projects/%s"><img src="%s" alt="%s" width="1200" height="900" loading="lazy" decoding="async">'
             '<div class="cs-b"><span class="cs-k">%s</span><h3>%s</h3><p>%s</p><span class="go">Read the case study</span></div></a>'
-            % (" feat" if feat else "", q["slug"], html.escape(q["card"]["src"], True), html.escape(q["card"].get("alt", ""), True),
+            % (" feat" if feat else "", q["slug"], esc_attr(q["card"]["src"], True), esc_attr(q["card"].get("alt", ""), True),
                value(q.get("tag", "")), value(q.get("card_title", q["h1"])), value(q.get("card_text", ""))))
 
 
@@ -244,10 +249,10 @@ def project_pages(ourwork_html):
 
     def head(p, url, title, desc, og, kind="article"):
         return ('<!DOCTYPE html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
-                + GTM + '<title>%s</title><meta name="description" content="%s">' % (esc_text(title), html.escape(desc, True))
+                + GTM + '<title>%s</title><meta name="description" content="%s">' % (esc_text(title), esc_attr(desc, True))
                 + '<link rel="canonical" href="%s"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">' % url
                 + '<meta name="theme-color" content="#F5F2EC"><meta property="og:site_name" content="Northmark Chimney"><meta property="og:locale" content="en_CA">'
-                + '<meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:type" content="%s">' % (html.escape(title, True), html.escape(desc, True), kind)
+                + '<meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:type" content="%s">' % (esc_attr(title, True), esc_attr(desc, True), kind)
                 + '<meta property="og:url" content="%s"><meta property="og:image" content="%s"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">' % (url, SITE_URL + og)
                 + '<meta name="twitter:card" content="summary_large_image">' + FONTS + "<style>" + CSS + EXTRA_CSS + "</style>"
                 + '<script type="application/ld+json">%s</script>' % json.dumps(schema(p, url, title, desc), ensure_ascii=False) + TAIL + "</head><body>")
@@ -290,13 +295,13 @@ def project_pages(ourwork_html):
                 '<figure class="shot tall"><img src="%s"%s alt="%s" width="1200" height="1600" fetchpriority="high" decoding="async">'
                 '<figcaption><b>Photo from the job.</b> %s</figcaption></figure></div></section>'
                 % (value(p.get("crumb", p["h1"])), value(p.get("tag", "")), value(p["h1"]), value(p.get("lead", "")), acts(), specs,
-                   html.escape(h, True), srcset, html.escape(p["hero"].get("alt", ""), True), value(p.get("hero_caption", ""))))
+                   esc_attr(h, True), srcset, esc_attr(p["hero"].get("alt", ""), True), value(p.get("hero_caption", ""))))
 
     def fig(f):
         s = f["src"]; base = s[:-4] if s.endswith(".jpg") else None
         srcset = ' srcset="%s-800.jpg 800w, %s 1200w" sizes="(max-width:1000px) 46vw, 40vw"' % (base, s) if base and os.path.exists(base.lstrip("/") + "-800.jpg") else ""
         return ('<figure><img src="%s"%s alt="%s" width="1200" height="900" loading="lazy" decoding="async"><figcaption><b>%s</b> %s</figcaption></figure>'
-                % (html.escape(s, True), srcset, html.escape(f.get("alt", ""), True), value(f.get("label", "")), value(f.get("caption", ""))))
+                % (esc_attr(s, True), srcset, esc_attr(f.get("alt", ""), True), value(f.get("label", "")), value(f.get("caption", ""))))
 
     def story(p):
         steps = "".join('<li><div><b>%s</b><p>%s</p></div></li>' % (value(s["title"]), value(s["text"])) for s in p.get("steps", []))
@@ -321,7 +326,7 @@ def project_pages(ourwork_html):
             if not s: continue
             cards += ('<a class="svc" href="%s"><div class="svc-img"><img src="%s" alt="%s" width="1200" height="900" loading="lazy" decoding="async"></div>'
                       '<div class="svc-b"><h3>%s</h3><p class="svc-pr"><b>Fixes</b>%s</p><p class="svc-bn">%s</p><span class="go">Learn More</span></div></a>'
-                      % (s["url"], html.escape(s["image"], True), html.escape(s["alt"], True), value(s["name"]), value(s["fixes"]), value(s["benefit"])))
+                      % (s["url"], esc_attr(s["image"], True), esc_attr(s["alt"], True), value(s["name"]), value(s["fixes"]), value(s["benefit"])))
         others = [q for q in projects if q["slug"] != p["slug"]]
         more = ""
         if others:
@@ -373,7 +378,7 @@ def project_pages(ourwork_html):
             '<div class="step"><span class="n">Step 4</span><h3>Photos of the result</h3><p>You see the finished work the same way we do — in photos, including the parts of the chimney you cannot see from the ground.</p></div></div></div></section>'
             % (value(hub.get("h1", "Chimney Projects: Real Jobs In Toronto & The GTA, Start To Finish")),
                value(hub.get("lead", "Recent Northmark jobs, each written up the way we explain work to the homeowner: what we found, what we did, and the photo of the finished chimney. No stock images — every photo here was taken on the job.")),
-               acts(), TICK_SM, TICK_SM, TICK_SM, html.escape(heroimg, True), html.escape(first["hero"].get("alt", "") if first else "", True),
+               acts(), TICK_SM, TICK_SM, TICK_SM, esc_attr(heroimg, True), esc_attr(first["hero"].get("alt", "") if first else "", True),
                value(first.get("hero_caption", "") if first else ""), TRUST, cards))
     body += cta("Want This For Your Chimney?", "Book the free inspection. We photograph what we find and give you the price in writing before any work starts.")
     out["projects.html"] = head(None, SITE_URL + "/projects/", title, desc, (first.get("og") or first["hero"]["src"]) if first else "/og-image.jpg", "website") + HEADER + body + FOOTER
@@ -443,10 +448,10 @@ def guide_pages(src):
 
     def head(g, url, title, desc, og, kind="article"):
         return ('<!DOCTYPE html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
-                + GTM + '<title>%s</title><meta name="description" content="%s">' % (esc_text(title), html.escape(desc, True))
+                + GTM + '<title>%s</title><meta name="description" content="%s">' % (esc_text(title), esc_attr(desc, True))
                 + '<link rel="canonical" href="%s"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">' % url
                 + '<meta name="theme-color" content="#F5F2EC"><meta property="og:site_name" content="Northmark Chimney"><meta property="og:locale" content="en_CA">'
-                + '<meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:type" content="%s">' % (html.escape(title, True), html.escape(desc, True), kind)
+                + '<meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:type" content="%s">' % (esc_attr(title, True), esc_attr(desc, True), kind)
                 + '<meta property="og:url" content="%s"><meta property="og:image" content="%s">' % (url, SITE_URL + og)
                 + '<meta name="twitter:card" content="summary_large_image">' + FONTS + "<style>" + CSS + EXTRA_CSS + GUIDE_CSS + "</style>"
                 + '<script type="application/ld+json">%s</script>' % json.dumps(schema(g, url, title, desc), ensure_ascii=False) + TAIL + "</head><body>")
@@ -479,7 +484,7 @@ def guide_pages(src):
                 '<span class="tag">%s</span><h1>%s</h1><p class="lead">%s</p>%s</div>'
                 '<figure class="shot land"><img src="%s" alt="%s" width="1200" height="800" fetchpriority="high" decoding="async"><figcaption>%s</figcaption></figure></div></section>'
                 % (value(re.sub(r"[:—].*$", "", g["h1"]).strip()), value(g.get("tag", "Guide")), value(g["h1"]), value(g.get("lead", "")), acts(),
-                   html.escape(h, True), html.escape(g["hero"].get("alt", ""), True), value(g.get("hero_caption", ""))))
+                   esc_attr(h, True), esc_attr(g["hero"].get("alt", ""), True), value(g.get("hero_caption", ""))))
 
     def body(g):
         secs = "".join("<h2>%s</h2>%s" % (value(s["h2"]), esc_html(s["body"])) for s in g.get("sections", []))
@@ -493,7 +498,7 @@ def guide_pages(src):
         proj = next((q for q in projects if q.get("service") == g.get("service") or g.get("service") in q.get("related", [])), None)
         if proj:
             aside += ('<a class="cs" href="/projects/%s"><img src="%s" alt="%s" width="1200" height="900" loading="lazy" decoding="async"><div class="cs-b"><span class="cs-k">From our work</span><h3>%s</h3><span class="go">Read the case study</span></div></a>'
-                      % (proj["slug"], html.escape(proj["card"]["src"], True), html.escape(proj["card"].get("alt", ""), True), value(proj.get("card_title", proj["h1"]))))
+                      % (proj["slug"], esc_attr(proj["card"]["src"], True), esc_attr(proj["card"].get("alt", ""), True), value(proj.get("card_title", proj["h1"]))))
         aside += "</div>"
         return '<section class="sec" aria-label="Guide"><div class="wrap"><div class="guide"><article class="prose">%s</article>%s</div></div></section>' % (secs, aside)
 
@@ -512,7 +517,7 @@ def guide_pages(src):
 
     def gcard(g):
         return ('<a class="cs" href="/guides/%s"><img src="%s" alt="%s" width="1200" height="900" loading="lazy" decoding="async"><div class="cs-b"><span class="cs-k">%s</span><h3>%s</h3><p>%s</p><span class="go">Read the guide</span></div></a>'
-                % (g["slug"], html.escape(g["hero"]["src"], True), html.escape(g["hero"].get("alt", ""), True), value(g.get("tag", "Guide")), value(g["h1"]), value(g.get("description", ""))))
+                % (g["slug"], esc_attr(g["hero"]["src"], True), esc_attr(g["hero"].get("alt", ""), True), value(g.get("tag", "Guide")), value(g["h1"]), value(g.get("description", ""))))
 
     out = {}
     for g in guides:
@@ -546,7 +551,7 @@ def write_site_files(pages):
     prio = {"index.html": "1.0", "our-work.html": "0.8", "about.html": "0.6", "chimney-service-prices-toronto.html": "0.8"}
     urls = []
     for pg in pages:
-        if pg in ("404.html", "thanks.html"): continue
+        if pg in ("404.html", "thanks.html", "free-chimney-inspection-toronto.html"): continue  # noindex pages stay out of the sitemap
         u = "/" if pg == "index.html" else "/" + pg[:-5]
         pr = prio.get(pg, "0.7" if pg.startswith("chimney-services-") else "0.9")
         urls.append((u, pr))
