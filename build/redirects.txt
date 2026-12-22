@@ -29,6 +29,8 @@
 /chimney-services-leaside-davisville  /chimney-services-leaside-davisville.html  200
 /chimney-services-cabbagetown-corktown  /chimney-services-cabbagetown-corktown.html  200
 /chimney-services-mimico-new-toronto  /chimney-services-mimico-new-toronto.html  200
+/free-chimney-inspection-toronto  /free-chimney-inspection-toronto.html  200
+/thanks  /thanks.html  200
 /chimney-services-brampton  /chimney-services-brampton.html  200
 /chimney-services-oakville  /chimney-services-oakville.html  200
 /chimney-services-burlington  /chimney-services-burlington.html  200
@@ -50,5 +52,3 @@
 /chimney-services-bradford  /chimney-services-bradford.html  200
 /chimney-services-innisfil  /chimney-services-innisfil.html  200
 /chimney-services-barrie  /chimney-services-barrie.html  200
-/free-chimney-inspection-toronto  /free-chimney-inspection-toronto.html  200
-/thanks  /thanks.html  200
