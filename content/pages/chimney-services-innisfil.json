@@ -1,12 +1,12 @@
 {
  "meta": {
-  "title": "Chimney Sweep Innisfil | Inspection & Repair | Northmark",
-  "description": "Chimney sweep, inspection and repair in Innisfil, including Alcona, Stroud and Lefroy. {{site.offer_price}} winter sweep, free inspection at your home, price before any work."
+  "title": "Chimney Services Innisfil | Northmark Chimney",
+  "description": "Chimney cleaning, inspection and repair in Innisfil. Free inspection at your home, camera photos, and the price before any work. Call {{site.phone}}."
  },
  "hero": {
   "t": "Innisfil",
-  "h1": "Chimney Sweep And Repair In Innisfil",
-  "p": "Chimney sweeping, inspection and repair for homes in Innisfil, including Alcona, Stroud, Lefroy, Belle Ewart and Cookstown. The inspection visit is free, you see photos, and you get the price before any work.",
+  "h1": "Chimney Services In Innisfil",
+  "p": "Chimney cleaning, inspection and repair for Innisfil — Alcona, Stroud, Lefroy, Belle Ewart and the lakefront. The inspection visit is free, you see photos of what we find, and you get the price before anything starts.",
   "btn": "Book my free inspection",
   "t-2": "<b>Free 19-point inspection at your home</b> — a real look, then a price on the spot",
   "t-3": "<b>Camera photos you keep</b> — you see what we see, before any work",
@@ -18,15 +18,15 @@
  },
  "job": {
   "img": {
-   "src": "/g-04.jpg",
-   "alt": "Stone chimney inspected and repaired by Northmark"
+   "src": "/g-07.jpg",
+   "alt": "Fireplace after a Northmark chimney sweep"
   },
-  "cap": "Stone chimney repair<span>Northmark · GTA</span>",
+  "cap": "A chimney sweep<span>Northmark · GTA</span>",
   "h2": "Chimneys In Innisfil",
-  "p": "Innisfil runs along the shore of Lake Simcoe, with year-round homes, former cottages and newer subdivisions in Alcona and Lefroy. Snowy winters and lake wind are hard on chimneys, and many homes use a wood stove or fireplace.",
-  "p-2": "The photo is a Northmark job in the GTA: a stone chimney inspected and repaired. If your chimney in Innisfil has a similar problem, the visit starts the same way: we come out, look at it, and tell you what it needs and what it costs.",
+  "p": "Innisfil is cottages turned year-round homes, and that means wood stoves, inserts and chimneys that were built for summer use. We see a lot of undersized liners and no caps. The camera inspection tells you quickly whether yours is safe to run all winter.",
+  "p-2": "The photo is a recent Northmark job in the GTA — a chimney sweep. If your chimney in Innisfil has a similar problem, the visit starts the same way: we come out, look at it, and tell you what it needs and what it costs.",
   "btn": "Book my free inspection",
-  "btn-2": "About Chimney Repair"
+  "btn-2": "About Chimney Cleaning"
  },
  "svc": {
   "h2": "Chimney Services For Innisfil Homes",
@@ -66,38 +66,24 @@
   "q": "Do you charge to come out to Innisfil?",
   "p-2": "No. The inspection visit is free, at your home. A technician looks at the chimney, shows you what they found, and gives you a price on the spot. You decide from there.",
   "q-2": "How soon can you get to Innisfil?",
-  "p-3": "Call {{site.phone}} and we will give you the earliest real slot for your area. We work every day, {{site.hours}}.",
-  "q-3": "I converted a cottage in Innisfil to a year-round home. Should the chimney be checked?",
-  "p-4": "Yes. A chimney that saw light use in summer will work much harder through a winter. The free inspection shows whether the liner, cap and masonry are up to it.",
-  "q-4": "How much does a chimney sweep cost in Innisfil?",
-  "p-5": "This winter a standard chimney sweep is {{site.offer_price}}, with the 19-point inspection included. Repairs are priced after the free inspection, once we have seen the chimney. Call and we will confirm the price for your chimney before booking.",
-  "q-5": "Do you do both wood-burning and gas fireplaces?",
-  "p-6": "Yes. They need different attention, so tell us which you have when you call and we will send the right person.",
-  "q-6": "Will the sweep make a mess in my house?",
-  "p-7": "No. Floors and the fireplace area are covered before any tool comes out, the vacuum runs while we sweep, and the area is left the way we found it, or cleaner.",
-  "q-7": "Do you work Saturdays and Sundays?",
-  "p-8": "Yes. Every day, {{site.hours}}, at the same price as a weekday.",
-  "q-8": "What chimney work do you do in Innisfil?",
-  "p-9": "The same as everywhere we work: cleaning, inspections, repairs, caps, liners, masonry and tuckpointing, flashing, maintenance and fireplace repair. Every job starts with the free inspection."
+  "p-3": "Innisfil is the north end of our area; we group visits with Barrie and Bradford. Call {{site.phone}} and we will give you the earliest real slot. We work every day, {{site.hours}}.",
+  "q-3": "Do you do both wood-burning and gas fireplaces?",
+  "p-4": "Yes. They need different attention, so tell us which you have when you call and we will send the right person.",
+  "q-4": "Will the sweep make a mess in my house?",
+  "p-5": "No. Floors and the fireplace area are covered before any tool comes out, the vacuum runs while we sweep, and the area is left the way we found it — or cleaner.",
+  "q-5": "Do you work Saturdays and Sundays?",
+  "p-6": "Yes. Every day, {{site.hours}}, at the same price as a weekday.",
+  "q-6": "What chimney work do you do in Innisfil?",
+  "p-7": "The same as everywhere we work: cleaning, inspections, repairs, caps, liners, masonry and tuckpointing, flashing, maintenance and fireplace repair. Every job starts with the free inspection."
  },
  "near": {
   "h2": "Nearby Areas We Serve",
-  "p": "We also work across Simcoe County and the nearby areas below. Not on the list? Call and ask.",
+  "p": "Not on the list? Call and ask — we cover Toronto, Simcoe County and most of the GTA.",
   "p-2": "<a class=\"xl\" href=\"{{site.google_profile}}\" target=\"_blank\" rel=\"noopener\" style=\"color:#fff\">Open Northmark On Google Maps</a>"
  },
  "book": {
   "h2": "Book In Innisfil",
   "p": "Tell us what is going on with your chimney and we will come and look at it, free.",
   "p-2": "Every Day {{site.hours}}. If we miss your call, we call right back."
- },
- "local": {
-  "h2": "What To Watch For On Innisfil Chimneys",
-  "p": "What tends to need attention on chimneys like the ones in Innisfil. Every job starts with the free inspection.",
-  "h3": "Snow And Lake Wind",
-  "p-2": "Heavy snow and wind off Lake Simcoe test the crown, cap and flashing. Water that gets into the brick freezes and widens cracks.",
-  "h3-2": "Older Cottages",
-  "p-3": "Homes that started as cottages sometimes have older or unlined chimneys. A camera inspection shows what is inside the flue.",
-  "h3-3": "Wood Stoves",
-  "p-4": "A wood stove used all winter needs regular sweeping and a sound liner."
  }
 }

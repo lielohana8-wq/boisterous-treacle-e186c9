@@ -1,12 +1,12 @@
 {
  "meta": {
-  "title": "Chimney Sweep Bradford | Inspection & Repair | Northmark",
-  "description": "Chimney sweep, inspection and repair in Bradford, including Bond Head. {{site.offer_price}} winter sweep, free inspection at your home, price before any work."
+  "title": "Chimney Services Bradford | Northmark Chimney",
+  "description": "Chimney cleaning, inspection and repair in Bradford. Free inspection at your home, camera photos, and the price before any work. Call {{site.phone}}."
  },
  "hero": {
   "t": "Bradford",
-  "h1": "Chimney Sweep And Repair In Bradford",
-  "p": "Chimney sweeping, inspection and repair for homes in Bradford West Gwillimbury, including downtown Bradford and Bond Head. The inspection visit is free, you see photos, and you get the price before any work.",
+  "h1": "Chimney Services In Bradford",
+  "p": "Chimney cleaning, inspection and repair in Bradford West Gwillimbury and Bond Head. The inspection visit is free, you see photos of what we find, and you get the price before anything starts.",
   "btn": "Book my free inspection",
   "t-2": "<b>Free 19-point inspection at your home</b> — a real look, then a price on the spot",
   "t-3": "<b>Camera photos you keep</b> — you see what we see, before any work",
@@ -19,14 +19,14 @@
  "job": {
   "img": {
    "src": "/g-06.jpg",
-   "alt": "Tuckpointing on a tall brick chimney above the roofline"
+   "alt": "Tuckpointing above the roofline on a GTA chimney"
   },
   "cap": "Tuckpointing<span>Northmark · GTA</span>",
   "h2": "Chimneys In Bradford",
-  "p": "Bradford has a small older core with brick homes and a lot of new subdivisions around it, where gas fireplaces and factory-built chimneys are common. Around Bond Head and the countryside, older farmhouses and wood heat are more common.",
-  "p-2": "The photo is a Northmark job in the GTA: tuckpointing above the roofline. If your chimney in Bradford has a similar problem, the visit starts the same way: we come out, look at it, and tell you what it needs and what it costs.",
+  "p": "Bradford has grown fast, so most calls are newer homes with gas fireplaces that need a vent and cap check, plus older homes in the town core and farm properties with wood stoves that need a sweep every season.",
+  "p-2": "The photo is a recent Northmark job in the GTA — tuckpointing above the roofline. If your chimney in Bradford has a similar problem, the visit starts the same way: we come out, look at it, and tell you what it needs and what it costs.",
   "btn": "Book my free inspection",
-  "btn-2": "About Masonry Repair"
+  "btn-2": "About Tuckpointing"
  },
  "svc": {
   "h2": "Chimney Services For Bradford Homes",
@@ -66,38 +66,24 @@
   "q": "Do you charge to come out to Bradford?",
   "p-2": "No. The inspection visit is free, at your home. A technician looks at the chimney, shows you what they found, and gives you a price on the spot. You decide from there.",
   "q-2": "How soon can you get to Bradford?",
-  "p-3": "Call {{site.phone}} and we will give you the earliest real slot for your area. We work every day, {{site.hours}}.",
-  "q-3": "Do you cover Bond Head and the rest of Bradford West Gwillimbury?",
-  "p-4": "Yes. Call {{site.phone}} and we will give you the earliest real slot for your address.",
-  "q-4": "How much does a chimney sweep cost in Bradford?",
-  "p-5": "This winter a standard chimney sweep is {{site.offer_price}}, with the 19-point inspection included. Repairs are priced after the free inspection, once we have seen the chimney. Call and we will confirm the price for your chimney before booking.",
-  "q-5": "Do you do both wood-burning and gas fireplaces?",
-  "p-6": "Yes. They need different attention, so tell us which you have when you call and we will send the right person.",
-  "q-6": "Will the sweep make a mess in my house?",
-  "p-7": "No. Floors and the fireplace area are covered before any tool comes out, the vacuum runs while we sweep, and the area is left the way we found it, or cleaner.",
-  "q-7": "Do you work Saturdays and Sundays?",
-  "p-8": "Yes. Every day, {{site.hours}}, at the same price as a weekday.",
-  "q-8": "What chimney work do you do in Bradford?",
-  "p-9": "The same as everywhere we work: cleaning, inspections, repairs, caps, liners, masonry and tuckpointing, flashing, maintenance and fireplace repair. Every job starts with the free inspection."
+  "p-3": "Bradford is on our north route with Newmarket, Innisfil and Barrie. Call {{site.phone}} and we will give you the earliest real slot. We work every day, {{site.hours}}.",
+  "q-3": "Do you do both wood-burning and gas fireplaces?",
+  "p-4": "Yes. They need different attention, so tell us which you have when you call and we will send the right person.",
+  "q-4": "Will the sweep make a mess in my house?",
+  "p-5": "No. Floors and the fireplace area are covered before any tool comes out, the vacuum runs while we sweep, and the area is left the way we found it — or cleaner.",
+  "q-5": "Do you work Saturdays and Sundays?",
+  "p-6": "Yes. Every day, {{site.hours}}, at the same price as a weekday.",
+  "q-6": "What chimney work do you do in Bradford?",
+  "p-7": "The same as everywhere we work: cleaning, inspections, repairs, caps, liners, masonry and tuckpointing, flashing, maintenance and fireplace repair. Every job starts with the free inspection."
  },
  "near": {
   "h2": "Nearby Areas We Serve",
-  "p": "We also work across Bradford West Gwillimbury and the nearby areas below. Not on the list? Call and ask.",
+  "p": "Not on the list? Call and ask — we cover Toronto, Simcoe County and most of the GTA.",
   "p-2": "<a class=\"xl\" href=\"{{site.google_profile}}\" target=\"_blank\" rel=\"noopener\" style=\"color:#fff\">Open Northmark On Google Maps</a>"
  },
  "book": {
   "h2": "Book In Bradford",
   "p": "Tell us what is going on with your chimney and we will come and look at it, free.",
   "p-2": "Every Day {{site.hours}}. If we miss your call, we call right back."
- },
- "local": {
-  "h2": "What To Watch For On Bradford Chimneys",
-  "p": "What tends to need attention on chimneys like Bradford's. The free inspection tells you which of these applies to your home.",
-  "h3": "Newer Chimneys",
-  "p-2": "Even on new homes, caps, chase covers, vents and flashing wear. A check every few years catches rust and leaks early.",
-  "h3-2": "Older Brick",
-  "p-3": "Older chimneys downtown and on farmhouses often need a crown repair, repointing or new flashing.",
-  "h3-3": "Wood-Burning Fireplaces And Stoves",
-  "p-4": "Wood heat means creosote. A sweep before the season keeps the flue clear."
  }
 }

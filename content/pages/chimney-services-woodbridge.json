@@ -1,12 +1,12 @@
 {
  "meta": {
-  "title": "Chimney Sweep Woodbridge | Inspection & Repair | Northmark",
-  "description": "Chimney sweep, inspection and repair in Woodbridge, including Sonoma Heights. {{site.offer_price}} winter sweep, free inspection at your home, price before any work."
+  "title": "Chimney Services Woodbridge | Northmark Chimney",
+  "description": "Chimney cleaning, inspection and repair in Woodbridge. Free inspection at your home, camera photos, and the price before any work. Call {{site.phone}}."
  },
  "hero": {
   "t": "Woodbridge",
-  "h1": "Chimney Sweep And Repair In Woodbridge",
-  "p": "Chimney sweeping, inspection and repair for Woodbridge homes, from the older streets of old Woodbridge to Sonoma Heights, Vellore Village, Islington Woods and nearby Kleinburg. The inspection visit is free, you see photos, and you get the price before any work.",
+  "h1": "Chimney Services In Woodbridge",
+  "p": "Chimney cleaning, inspection and repair for Woodbridge — the village core, Sonoma Heights, Vellore Village, Islington Woods and Kleinburg. The inspection visit is free, you see photos of what we find, and you get the price before anything starts.",
   "btn": "Book my free inspection",
   "t-2": "<b>Free 19-point inspection at your home</b> — a real look, then a price on the spot",
   "t-3": "<b>Camera photos you keep</b> — you see what we see, before any work",
@@ -19,12 +19,12 @@
  "job": {
   "img": {
    "src": "/g-08.jpg",
-   "alt": "Fireplace after a Northmark chimney sweep"
+   "alt": "Clean fireplace after a Northmark sweep"
   },
-  "cap": "Chimney sweep<span>Northmark · GTA</span>",
+  "cap": "A chimney sweep<span>Northmark · GTA</span>",
   "h2": "Chimneys In Woodbridge",
-  "p": "Woodbridge is part of Vaughan, with its own mix of homes. Old Woodbridge, near the Humber, has older houses, and many neighbourhoods were built from the 1970s on, often with large brick chimneys and more than one flue. Vellore Village and Sonoma Heights are newer, with many gas fireplaces.",
-  "p-2": "The photo is a Northmark job in the GTA: a chimney sweep, with the fireplace left clean. If your chimney in Woodbridge has a similar problem, the visit starts the same way: we come out, look at it, and tell you what it needs and what it costs.",
+  "p": "Woodbridge has a lot of larger homes with two or three fireplaces and a shared masonry chimney, which means multi-flue caps, liner checks on each flue and masonry that is exposed on all sides. We photograph every flue so you know which one needs what.",
+  "p-2": "The photo is a recent Northmark job in the GTA — a chimney sweep. If your chimney in Woodbridge has a similar problem, the visit starts the same way: we come out, look at it, and tell you what it needs and what it costs.",
   "btn": "Book my free inspection",
   "btn-2": "About Chimney Cleaning"
  },
@@ -66,38 +66,24 @@
   "q": "Do you charge to come out to Woodbridge?",
   "p-2": "No. The inspection visit is free, at your home. A technician looks at the chimney, shows you what they found, and gives you a price on the spot. You decide from there.",
   "q-2": "How soon can you get to Woodbridge?",
-  "p-3": "Call {{site.phone}} and we will give you the earliest real slot for your area. We work every day, {{site.hours}}.",
-  "q-3": "Do you also cover Kleinburg?",
-  "p-4": "Yes. We work across Woodbridge and the rest of Vaughan, including Kleinburg. Call {{site.phone}} and we will give you the earliest real slot for your address.",
-  "q-4": "How much does a chimney sweep cost in Woodbridge?",
-  "p-5": "This winter a standard chimney sweep is {{site.offer_price}}, with the 19-point inspection included. Repairs are priced after the free inspection, once we have seen the chimney. Call and we will confirm the price for your chimney before booking.",
-  "q-5": "Do you do both wood-burning and gas fireplaces?",
-  "p-6": "Yes. They need different attention, so tell us which you have when you call and we will send the right person.",
-  "q-6": "Will the sweep make a mess in my house?",
-  "p-7": "No. Floors and the fireplace area are covered before any tool comes out, the vacuum runs while we sweep, and the area is left the way we found it, or cleaner.",
-  "q-7": "Do you work Saturdays and Sundays?",
-  "p-8": "Yes. Every day, {{site.hours}}, at the same price as a weekday.",
-  "q-8": "What chimney work do you do in Woodbridge?",
-  "p-9": "The same as everywhere we work: cleaning, inspections, repairs, caps, liners, masonry and tuckpointing, flashing, maintenance and fireplace repair. Every job starts with the free inspection."
+  "p-3": "Woodbridge is part of our Vaughan route, so same-week visits are normal. Call {{site.phone}} and we will give you the earliest real slot. We work every day, {{site.hours}}.",
+  "q-3": "Do you do both wood-burning and gas fireplaces?",
+  "p-4": "Yes. They need different attention, so tell us which you have when you call and we will send the right person.",
+  "q-4": "Will the sweep make a mess in my house?",
+  "p-5": "No. Floors and the fireplace area are covered before any tool comes out, the vacuum runs while we sweep, and the area is left the way we found it — or cleaner.",
+  "q-5": "Do you work Saturdays and Sundays?",
+  "p-6": "Yes. Every day, {{site.hours}}, at the same price as a weekday.",
+  "q-6": "What chimney work do you do in Woodbridge?",
+  "p-7": "The same as everywhere we work: cleaning, inspections, repairs, caps, liners, masonry and tuckpointing, flashing, maintenance and fireplace repair. Every job starts with the free inspection."
  },
  "near": {
   "h2": "Nearby Areas We Serve",
-  "p": "We also work across the City of Vaughan and the nearby areas below. Not on the list? Call and ask.",
+  "p": "Not on the list? Call and ask — we cover Toronto, Vaughan and most of the GTA.",
   "p-2": "<a class=\"xl\" href=\"{{site.google_profile}}\" target=\"_blank\" rel=\"noopener\" style=\"color:#fff\">Open Northmark On Google Maps</a>"
  },
  "book": {
   "h2": "Book In Woodbridge",
   "p": "Tell us what is going on with your chimney and we will come and look at it, free.",
   "p-2": "Every Day {{site.hours}}. If we miss your call, we call right back."
- },
- "local": {
-  "h2": "What To Watch For On Woodbridge Chimneys",
-  "p": "What tends to need attention on chimneys like the ones in Woodbridge. Every job starts with the free inspection.",
-  "h3": "Large Chimneys, Several Flues",
-  "p-2": "Bigger homes often have a chimney with two or three flues. Each one needs checking and capping, not only the one you use.",
-  "h3-2": "Crowns And Caps",
-  "p-3": "The top of the chimney takes the most weather. A sealed crown and a proper cap stop water getting into the brick and the flue.",
-  "h3-3": "Gas Fireplaces",
-  "p-4": "Newer homes often burn gas. The vent and liner still need to be clear and in good shape."
  }
 }

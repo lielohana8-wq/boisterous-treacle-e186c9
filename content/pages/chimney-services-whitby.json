@@ -1,12 +1,12 @@
 {
  "meta": {
-  "title": "Chimney Sweep Whitby | Inspection & Repair | Northmark",
-  "description": "Chimney sweep, inspection and repair in Whitby, including Brooklin and Port Whitby. {{site.offer_price}} winter sweep, free inspection at your home, price before any work."
+  "title": "Chimney Services Whitby | Northmark Chimney",
+  "description": "Chimney cleaning, inspection and repair in Whitby. Free inspection at your home, camera photos, and the price before any work. Call {{site.phone}}."
  },
  "hero": {
   "t": "Whitby",
-  "h1": "Chimney Sweep And Repair In Whitby",
-  "p": "Chimney sweeping, inspection and repair for Whitby homes, from the older streets downtown and in Port Whitby to Brooklin, Pringle Creek and Williamsburg. The inspection visit is free, you see photos, and you get the price before any work.",
+  "h1": "Chimney Services In Whitby",
+  "p": "Chimney cleaning, inspection and repair for Whitby homeowners — downtown, Brooklin, Port Whitby, Pringle Creek and Williamsburg. The inspection visit is free, you see photos of what we find, and you get the price before anything starts.",
   "btn": "Book my free inspection",
   "t-2": "<b>Free 19-point inspection at your home</b> — a real look, then a price on the spot",
   "t-3": "<b>Camera photos you keep</b> — you see what we see, before any work",
@@ -21,10 +21,10 @@
    "src": "/g-03.jpg",
    "alt": "Stainless multi-flue chimney cap installed by Northmark"
   },
-  "cap": "Multi-flue chimney cap<span>Northmark · GTA</span>",
+  "cap": "A multi-flue cap<span>Northmark · GTA</span>",
   "h2": "Chimneys In Whitby",
-  "p": "Whitby mixes heritage and new. Downtown Whitby and the old village of Brooklin have older homes with brick chimneys, Port Whitby sits on the lake, and neighbourhoods like Pringle Creek, Williamsburg and north Brooklin are newer, often with gas fireplaces.",
-  "p-2": "The photo is a Northmark job in the GTA: a stainless cap covering several flues. If your chimney in Whitby has a similar problem, the visit starts the same way: we come out, look at it, and tell you what it needs and what it costs.",
+  "p": "Whitby has a lot of 1990s–2010s homes with gas fireplaces that have never had the vent or termination checked, plus older brick chimneys downtown and in Brooklin that need repointing and a crown seal.",
+  "p-2": "The photo is a recent Northmark job in the GTA — a multi-flue cap. If your chimney in Whitby has a similar problem, the visit starts the same way: we come out, look at it, and tell you what it needs and what it costs.",
   "btn": "Book my free inspection",
   "btn-2": "About Chimney Caps"
  },
@@ -66,38 +66,24 @@
   "q": "Do you charge to come out to Whitby?",
   "p-2": "No. The inspection visit is free, at your home. A technician looks at the chimney, shows you what they found, and gives you a price on the spot. You decide from there.",
   "q-2": "How soon can you get to Whitby?",
-  "p-3": "Call {{site.phone}} and we will give you the earliest real slot for your area. We work every day, {{site.hours}}.",
-  "q-3": "Do you cover Brooklin as well as Whitby?",
-  "p-4": "Yes. We work across Whitby, including Brooklin and Port Whitby. Call {{site.phone}} and we will give you the earliest real slot for your address.",
-  "q-4": "How much does a chimney sweep cost in Whitby?",
-  "p-5": "This winter a standard chimney sweep is {{site.offer_price}}, with the 19-point inspection included. Repairs are priced after the free inspection, once we have seen the chimney. Call and we will confirm the price for your chimney before booking.",
-  "q-5": "Do you do both wood-burning and gas fireplaces?",
-  "p-6": "Yes. They need different attention, so tell us which you have when you call and we will send the right person.",
-  "q-6": "Will the sweep make a mess in my house?",
-  "p-7": "No. Floors and the fireplace area are covered before any tool comes out, the vacuum runs while we sweep, and the area is left the way we found it, or cleaner.",
-  "q-7": "Do you work Saturdays and Sundays?",
-  "p-8": "Yes. Every day, {{site.hours}}, at the same price as a weekday.",
-  "q-8": "What chimney work do you do in Whitby?",
-  "p-9": "The same as everywhere we work: cleaning, inspections, repairs, caps, liners, masonry and tuckpointing, flashing, maintenance and fireplace repair. Every job starts with the free inspection."
+  "p-3": "Whitby is on our Durham route with Ajax, Pickering and Oshawa. Call {{site.phone}} and we will give you the earliest real slot. We work every day, {{site.hours}}.",
+  "q-3": "Do you do both wood-burning and gas fireplaces?",
+  "p-4": "Yes. They need different attention, so tell us which you have when you call and we will send the right person.",
+  "q-4": "Will the sweep make a mess in my house?",
+  "p-5": "No. Floors and the fireplace area are covered before any tool comes out, the vacuum runs while we sweep, and the area is left the way we found it — or cleaner.",
+  "q-5": "Do you work Saturdays and Sundays?",
+  "p-6": "Yes. Every day, {{site.hours}}, at the same price as a weekday.",
+  "q-6": "What chimney work do you do in Whitby?",
+  "p-7": "The same as everywhere we work: cleaning, inspections, repairs, caps, liners, masonry and tuckpointing, flashing, maintenance and fireplace repair. Every job starts with the free inspection."
  },
  "near": {
   "h2": "Nearby Areas We Serve",
-  "p": "We also work across Durham Region and the nearby areas below. Not on the list? Call and ask.",
+  "p": "Not on the list? Call and ask — we cover Toronto, Durham Region and most of the GTA.",
   "p-2": "<a class=\"xl\" href=\"{{site.google_profile}}\" target=\"_blank\" rel=\"noopener\" style=\"color:#fff\">Open Northmark On Google Maps</a>"
  },
  "book": {
   "h2": "Book In Whitby",
   "p": "Tell us what is going on with your chimney and we will come and look at it, free.",
   "p-2": "Every Day {{site.hours}}. If we miss your call, we call right back."
- },
- "local": {
-  "h2": "What To Watch For On Whitby Chimneys",
-  "p": "What tends to need attention on chimneys like Whitby's. Every job starts with the free inspection.",
-  "h3": "Wear On Older Brick",
-  "p-2": "Older chimneys downtown and in Brooklin often show open mortar joints, cracked crowns or loose flashing after many winters.",
-  "h3-2": "Wind Near The Lake",
-  "p-3": "Homes near the waterfront take more wind-driven rain, so caps, crowns and flashing matter more there.",
-  "h3-3": "Gas Fireplace Venting",
-  "p-4": "Newer homes often burn gas. The vent, cap and liner still need checking so exhaust leaves the house."
  }
 }

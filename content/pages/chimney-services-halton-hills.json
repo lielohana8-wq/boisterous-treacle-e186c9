@@ -1,12 +1,12 @@
 {
  "meta": {
-  "title": "Chimney Sweep Halton Hills | Inspection & Repair | Northmark",
-  "description": "Chimney sweep, inspection and repair in Halton Hills, including Georgetown and Acton. {{site.offer_price}} winter sweep, free inspection at your home, price before any work."
+  "title": "Chimney Services Halton Hills | Northmark Chimney",
+  "description": "Chimney cleaning, inspection and repair in Halton Hills. Free inspection at your home, camera photos, and the price before any work. Call {{site.phone}}."
  },
  "hero": {
   "t": "Halton Hills",
-  "h1": "Chimney Sweep And Repair In Halton Hills",
-  "p": "Chimney sweeping, inspection and repair for homes in Halton Hills, including Georgetown, Acton, Glen Williams and the rural properties in between. The inspection visit is free, you see photos, and you get the price before any work.",
+  "h1": "Chimney Services In Halton Hills",
+  "p": "Chimney cleaning, inspection and repair in Georgetown, Acton and the rural parts of Halton Hills. The inspection visit is free, you see photos of what we find, and you get the price before anything starts.",
   "btn": "Book my free inspection",
   "t-2": "<b>Free 19-point inspection at your home</b> — a real look, then a price on the spot",
   "t-3": "<b>Camera photos you keep</b> — you see what we see, before any work",
@@ -18,15 +18,15 @@
  },
  "job": {
   "img": {
-   "src": "/g-07.jpg",
-   "alt": "Fireplace after a Northmark chimney sweep"
+   "src": "/g-04.jpg",
+   "alt": "Stone chimney after inspection and repair by Northmark"
   },
-  "cap": "Chimney sweep<span>Northmark · GTA</span>",
+  "cap": "Stone chimney repair<span>Northmark · GTA</span>",
   "h2": "Chimneys In Halton Hills",
-  "p": "Halton Hills mixes town and country. Downtown Georgetown and Acton have older brick homes with original chimneys, newer subdivisions surround both towns, and rural properties around Glen Williams, Limehouse and Norval often heat with a wood stove or a wood-burning fireplace.",
-  "p-2": "The photo is a Northmark job in the GTA: a chimney sweep, with the fireplace left clean. If your chimney in Halton Hills has a similar problem, the visit starts the same way: we come out, look at it, and tell you what it needs and what it costs.",
+  "p": "Georgetown and Acton have a lot of older brick homes and rural properties with wood stoves and long chimney runs. Creosote builds faster on a stove that runs all winter, so a yearly sweep and a liner check are the two things we are asked for most.",
+  "p-2": "The photo is a recent Northmark job in the GTA — a stone chimney repair. If your chimney in Halton Hills has a similar problem, the visit starts the same way: we come out, look at it, and tell you what it needs and what it costs.",
   "btn": "Book my free inspection",
-  "btn-2": "About Chimney Cleaning"
+  "btn-2": "About Chimney Repair"
  },
  "svc": {
   "h2": "Chimney Services For Halton Hills Homes",
@@ -66,38 +66,24 @@
   "q": "Do you charge to come out to Halton Hills?",
   "p-2": "No. The inspection visit is free, at your home. A technician looks at the chimney, shows you what they found, and gives you a price on the spot. You decide from there.",
   "q-2": "How soon can you get to Halton Hills?",
-  "p-3": "Call {{site.phone}} and we will give you the earliest real slot for your area. We work every day, {{site.hours}}.",
-  "q-3": "Do you sweep wood stove chimneys in Georgetown and Acton?",
-  "p-4": "Yes. We sweep wood stove and fireplace chimneys and check the flue, the cap and the masonry while we are there. If your stove runs most of the winter, a sweep before the season is a good habit.",
-  "q-4": "How much does a chimney sweep cost in Halton Hills?",
-  "p-5": "This winter a standard chimney sweep is {{site.offer_price}}, with the 19-point inspection included. Repairs are priced after the free inspection, once we have seen the chimney. Call and we will confirm the price for your chimney before booking.",
-  "q-5": "Do you do both wood-burning and gas fireplaces?",
-  "p-6": "Yes. They need different attention, so tell us which you have when you call and we will send the right person.",
-  "q-6": "Will the sweep make a mess in my house?",
-  "p-7": "No. Floors and the fireplace area are covered before any tool comes out, the vacuum runs while we sweep, and the area is left the way we found it, or cleaner.",
-  "q-7": "Do you work Saturdays and Sundays?",
-  "p-8": "Yes. Every day, {{site.hours}}, at the same price as a weekday.",
-  "q-8": "What chimney work do you do in Halton Hills?",
-  "p-9": "The same as everywhere we work: cleaning, inspections, repairs, caps, liners, masonry and tuckpointing, flashing, maintenance and fireplace repair. Every job starts with the free inspection."
+  "p-3": "We cover Halton Hills on our west route with Milton and Brampton. Call {{site.phone}} and we will give you the earliest real slot. We work every day, {{site.hours}}.",
+  "q-3": "Do you do both wood-burning and gas fireplaces?",
+  "p-4": "Yes. They need different attention, so tell us which you have when you call and we will send the right person.",
+  "q-4": "Will the sweep make a mess in my house?",
+  "p-5": "No. Floors and the fireplace area are covered before any tool comes out, the vacuum runs while we sweep, and the area is left the way we found it — or cleaner.",
+  "q-5": "Do you work Saturdays and Sundays?",
+  "p-6": "Yes. Every day, {{site.hours}}, at the same price as a weekday.",
+  "q-6": "What chimney work do you do in Halton Hills?",
+  "p-7": "The same as everywhere we work: cleaning, inspections, repairs, caps, liners, masonry and tuckpointing, flashing, maintenance and fireplace repair. Every job starts with the free inspection."
  },
  "near": {
   "h2": "Nearby Areas We Serve",
-  "p": "We also work across Halton Region and the nearby areas below. Not on the list? Call and ask.",
+  "p": "Not on the list? Call and ask — we cover Toronto, Halton Region and most of the GTA.",
   "p-2": "<a class=\"xl\" href=\"{{site.google_profile}}\" target=\"_blank\" rel=\"noopener\" style=\"color:#fff\">Open Northmark On Google Maps</a>"
  },
  "book": {
   "h2": "Book In Halton Hills",
   "p": "Tell us what is going on with your chimney and we will come and look at it, free.",
   "p-2": "Every Day {{site.hours}}. If we miss your call, we call right back."
- },
- "local": {
-  "h2": "What To Watch For On Halton Hills Chimneys",
-  "p": "What tends to need attention on chimneys like the ones in Halton Hills. Every job starts with the free inspection.",
-  "h3": "Heavy Wood Burning",
-  "p-2": "A fireplace or stove that runs most of the winter builds creosote fast. Regular sweeping keeps the flue clear and lowers the risk of a chimney fire.",
-  "h3-2": "Older Brick In Town",
-  "p-3": "Older chimneys in Georgetown and Acton often need crown repair, tuckpointing and new flashing after many winters.",
-  "h3-3": "Caps On Rural Chimneys",
-  "p-4": "Out in the country, birds and animals look for a warm, open flue. A proper cap keeps them and the rain out."
  }
 }

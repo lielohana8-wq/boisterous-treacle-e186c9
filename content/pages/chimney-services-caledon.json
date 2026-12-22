@@ -1,12 +1,12 @@
 {
  "meta": {
-  "title": "Chimney Sweep Caledon | Inspection & Repair | Northmark",
-  "description": "Chimney sweep, inspection and repair in Caledon, including Bolton and Caledon East. {{site.offer_price}} winter sweep, free inspection at your home, price before any work."
+  "title": "Chimney Services Caledon | Northmark Chimney",
+  "description": "Chimney cleaning, inspection and repair in Caledon. Free inspection at your home, camera photos, and the price before any work. Call {{site.phone}}."
  },
  "hero": {
   "t": "Caledon",
-  "h1": "Chimney Sweep And Repair In Caledon",
-  "p": "Chimney sweeping, inspection and repair for Caledon homes, from Bolton and Caledon East to the farmhouses and country properties around Inglewood, Palgrave and Caledon Village. The inspection visit is free, you see photos, and you get the price before any work.",
+  "h1": "Chimney Services In Caledon",
+  "p": "Chimney cleaning, inspection and repair across Caledon — Bolton, Caledon East, Caledon Village, Inglewood, Palgrave and the rural roads between them. The inspection visit is free, you see photos of what we find, and you get the price before anything starts.",
   "btn": "Book my free inspection",
   "t-2": "<b>Free 19-point inspection at your home</b> — a real look, then a price on the spot",
   "t-3": "<b>Camera photos you keep</b> — you see what we see, before any work",
@@ -19,12 +19,12 @@
  "job": {
   "img": {
    "src": "/g-02.jpg",
-   "alt": "Brick chimney after masonry and tuckpointing work"
+   "alt": "Masonry and tuckpointing on a brick chimney"
   },
-  "cap": "Masonry and tuckpointing<span>Northmark · GTA</span>",
+  "cap": "Masonry repair<span>Northmark · GTA</span>",
   "h2": "Chimneys In Caledon",
-  "p": "Caledon is mostly rural, with towns like Bolton and Caledon East in between. Many homes heat with wood, some with large stone or brick chimneys on older farmhouses, while Bolton has a mix of older homes and newer subdivisions with gas fireplaces.",
-  "p-2": "The photo is a Northmark job in the GTA: masonry and tuckpointing on an older brick chimney. If your chimney in Caledon has a similar problem, the visit starts the same way: we come out, look at it, and tell you what it needs and what it costs.",
+  "p": "Caledon is wood-stove country. Rural homes with a stove or insert that runs daily need a sweep every season, and we see a lot of liners that were never sized for the appliance. Bolton's subdivisions are more like Brampton: brick chimneys and gas units.",
+  "p-2": "The photo is a recent Northmark job in the GTA — masonry repair. If your chimney in Caledon has a similar problem, the visit starts the same way: we come out, look at it, and tell you what it needs and what it costs.",
   "btn": "Book my free inspection",
   "btn-2": "About Masonry Repair"
  },
@@ -66,38 +66,24 @@
   "q": "Do you charge to come out to Caledon?",
   "p-2": "No. The inspection visit is free, at your home. A technician looks at the chimney, shows you what they found, and gives you a price on the spot. You decide from there.",
   "q-2": "How soon can you get to Caledon?",
-  "p-3": "Call {{site.phone}} and we will give you the earliest real slot for your area. We work every day, {{site.hours}}.",
-  "q-3": "Do you work on stone chimneys on older Caledon farmhouses?",
-  "p-4": "Yes. We inspect stone and brick chimneys, repoint mortar, repair crowns and fit caps and liners. We look first, show you photos and price only what the chimney needs.",
-  "q-4": "How much does a chimney sweep cost in Caledon?",
-  "p-5": "This winter a standard chimney sweep is {{site.offer_price}}, with the 19-point inspection included. Repairs are priced after the free inspection, once we have seen the chimney. Call and we will confirm the price for your chimney before booking.",
-  "q-5": "Do you do both wood-burning and gas fireplaces?",
-  "p-6": "Yes. They need different attention, so tell us which you have when you call and we will send the right person.",
-  "q-6": "Will the sweep make a mess in my house?",
-  "p-7": "No. Floors and the fireplace area are covered before any tool comes out, the vacuum runs while we sweep, and the area is left the way we found it, or cleaner.",
-  "q-7": "Do you work Saturdays and Sundays?",
-  "p-8": "Yes. Every day, {{site.hours}}, at the same price as a weekday.",
-  "q-8": "What chimney work do you do in Caledon?",
-  "p-9": "The same as everywhere we work: cleaning, inspections, repairs, caps, liners, masonry and tuckpointing, flashing, maintenance and fireplace repair. Every job starts with the free inspection."
+  "p-3": "Caledon is on our north-west route with Brampton and Orangeville. Call {{site.phone}} and we will give you the earliest real slot. We work every day, {{site.hours}}.",
+  "q-3": "Do you do both wood-burning and gas fireplaces?",
+  "p-4": "Yes. They need different attention, so tell us which you have when you call and we will send the right person.",
+  "q-4": "Will the sweep make a mess in my house?",
+  "p-5": "No. Floors and the fireplace area are covered before any tool comes out, the vacuum runs while we sweep, and the area is left the way we found it — or cleaner.",
+  "q-5": "Do you work Saturdays and Sundays?",
+  "p-6": "Yes. Every day, {{site.hours}}, at the same price as a weekday.",
+  "q-6": "What chimney work do you do in Caledon?",
+  "p-7": "The same as everywhere we work: cleaning, inspections, repairs, caps, liners, masonry and tuckpointing, flashing, maintenance and fireplace repair. Every job starts with the free inspection."
  },
  "near": {
   "h2": "Nearby Areas We Serve",
-  "p": "We also work across Peel Region and the nearby areas below. Not on the list? Call and ask.",
+  "p": "Not on the list? Call and ask — we cover Toronto, Peel Region and most of the GTA.",
   "p-2": "<a class=\"xl\" href=\"{{site.google_profile}}\" target=\"_blank\" rel=\"noopener\" style=\"color:#fff\">Open Northmark On Google Maps</a>"
  },
  "book": {
   "h2": "Book In Caledon",
   "p": "Tell us what is going on with your chimney and we will come and look at it, free.",
   "p-2": "Every Day {{site.hours}}. If we miss your call, we call right back."
- },
- "local": {
-  "h2": "What To Watch For On Caledon Chimneys",
-  "p": "What tends to need attention on chimneys like Caledon's. The free inspection shows which of these applies to yours.",
-  "h3": "Creosote From Regular Wood Heat",
-  "p-2": "When wood is a main source of heat, creosote builds up quickly in the flue. Sweeping on a regular schedule keeps the chimney drawing well and lowers the fire risk.",
-  "h3-2": "Stone And Older Masonry",
-  "p-3": "Stone chimneys on older country homes need the right mortar and careful repointing. Gaps let water in and freeze-thaw does the rest.",
-  "h3-3": "Exposed Chimneys",
-  "p-4": "Open country means more wind and weather on the chimney. Caps, crowns and flashing take the hardest hits."
  }
 }

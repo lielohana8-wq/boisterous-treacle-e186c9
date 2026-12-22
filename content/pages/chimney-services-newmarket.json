@@ -1,12 +1,12 @@
 {
  "meta": {
-  "title": "Chimney Sweep Newmarket | Inspection & Repair | Northmark",
-  "description": "Chimney sweep, inspection and repair in Newmarket, including Main Street and Glenway. {{site.offer_price}} winter sweep, free inspection at your home, price before any work."
+  "title": "Chimney Services Newmarket | Northmark Chimney",
+  "description": "Chimney cleaning, inspection and repair in Newmarket. Free inspection at your home, camera photos, and the price before any work. Call {{site.phone}}."
  },
  "hero": {
   "t": "Newmarket",
-  "h1": "Chimney Sweep And Repair In Newmarket",
-  "p": "Chimney sweeping, inspection and repair for Newmarket homes, from the older houses around Main Street to Glenway, Stonehaven, Summerhill and Woodland Hill. The inspection visit is free, you see photos, and you get the price before any work.",
+  "h1": "Chimney Services In Newmarket",
+  "p": "Chimney cleaning, inspection and repair for Newmarket homeowners — Main Street, Glenway, Stonehaven, Summerhill and Woodland Hill. The inspection visit is free, you see photos of what we find, and you get the price before anything starts.",
   "btn": "Book my free inspection",
   "t-2": "<b>Free 19-point inspection at your home</b> — a real look, then a price on the spot",
   "t-3": "<b>Camera photos you keep</b> — you see what we see, before any work",
@@ -18,15 +18,15 @@
  },
  "job": {
   "img": {
-   "src": "/g-07.jpg",
-   "alt": "Fireplace after a Northmark chimney sweep"
+   "src": "/g-04.jpg",
+   "alt": "Stone chimney after inspection and repair by Northmark"
   },
-  "cap": "Chimney sweep<span>Northmark · GTA</span>",
+  "cap": "Stone chimney repair<span>Northmark · GTA</span>",
   "h2": "Chimneys In Newmarket",
-  "p": "Newmarket's oldest homes are around historic Main Street, many with original brick chimneys. Neighbourhoods like Glenway and Summerhill are from the 1980s and 90s, and Stonehaven, Woodland Hill and the newer parts of town mostly have gas fireplaces and factory-built or lined chimneys.",
-  "p-2": "The photo is a Northmark job in the GTA: a chimney sweep, with the fireplace left clean. If your chimney in Newmarket has a similar problem, the visit starts the same way: we come out, look at it, and tell you what it needs and what it costs.",
+  "p": "Newmarket's older streets have brick chimneys that are now 50–100 years old and often unlined; the subdivisions from the 1990s on mostly have gas fireplaces. Either way the visit starts with the camera and a price on the spot.",
+  "p-2": "The photo is a recent Northmark job in the GTA — a stone chimney repair. If your chimney in Newmarket has a similar problem, the visit starts the same way: we come out, look at it, and tell you what it needs and what it costs.",
   "btn": "Book my free inspection",
-  "btn-2": "About Chimney Cleaning"
+  "btn-2": "About Chimney Repair"
  },
  "svc": {
   "h2": "Chimney Services For Newmarket Homes",
@@ -66,38 +66,24 @@
   "q": "Do you charge to come out to Newmarket?",
   "p-2": "No. The inspection visit is free, at your home. A technician looks at the chimney, shows you what they found, and gives you a price on the spot. You decide from there.",
   "q-2": "How soon can you get to Newmarket?",
-  "p-3": "Call {{site.phone}} and we will give you the earliest real slot for your area. We work every day, {{site.hours}}.",
-  "q-3": "Is a free inspection really free in Newmarket?",
-  "p-4": "Yes. The visit costs nothing, wherever you are in the area we serve. You get photos of what we found and a price on the spot, with no obligation.",
-  "q-4": "How much does a chimney sweep cost in Newmarket?",
-  "p-5": "This winter a standard chimney sweep is {{site.offer_price}}, with the 19-point inspection included. Repairs are priced after the free inspection, once we have seen the chimney. Call and we will confirm the price for your chimney before booking.",
-  "q-5": "Do you do both wood-burning and gas fireplaces?",
-  "p-6": "Yes. They need different attention, so tell us which you have when you call and we will send the right person.",
-  "q-6": "Will the sweep make a mess in my house?",
-  "p-7": "No. Floors and the fireplace area are covered before any tool comes out, the vacuum runs while we sweep, and the area is left the way we found it, or cleaner.",
-  "q-7": "Do you work Saturdays and Sundays?",
-  "p-8": "Yes. Every day, {{site.hours}}, at the same price as a weekday.",
-  "q-8": "What chimney work do you do in Newmarket?",
-  "p-9": "The same as everywhere we work: cleaning, inspections, repairs, caps, liners, masonry and tuckpointing, flashing, maintenance and fireplace repair. Every job starts with the free inspection."
+  "p-3": "Newmarket is a regular stop on our York Region route. Call {{site.phone}} and we will give you the earliest real slot. We work every day, {{site.hours}}.",
+  "q-3": "Do you do both wood-burning and gas fireplaces?",
+  "p-4": "Yes. They need different attention, so tell us which you have when you call and we will send the right person.",
+  "q-4": "Will the sweep make a mess in my house?",
+  "p-5": "No. Floors and the fireplace area are covered before any tool comes out, the vacuum runs while we sweep, and the area is left the way we found it — or cleaner.",
+  "q-5": "Do you work Saturdays and Sundays?",
+  "p-6": "Yes. Every day, {{site.hours}}, at the same price as a weekday.",
+  "q-6": "What chimney work do you do in Newmarket?",
+  "p-7": "The same as everywhere we work: cleaning, inspections, repairs, caps, liners, masonry and tuckpointing, flashing, maintenance and fireplace repair. Every job starts with the free inspection."
  },
  "near": {
   "h2": "Nearby Areas We Serve",
-  "p": "We also work across York Region and the nearby areas below. Not on the list? Call and ask.",
+  "p": "Not on the list? Call and ask — we cover Toronto, York Region and most of the GTA.",
   "p-2": "<a class=\"xl\" href=\"{{site.google_profile}}\" target=\"_blank\" rel=\"noopener\" style=\"color:#fff\">Open Northmark On Google Maps</a>"
  },
  "book": {
   "h2": "Book In Newmarket",
   "p": "Tell us what is going on with your chimney and we will come and look at it, free.",
   "p-2": "Every Day {{site.hours}}. If we miss your call, we call right back."
- },
- "local": {
-  "h2": "What To Watch For On Newmarket Chimneys",
-  "p": "What tends to need attention on chimneys like Newmarket's. Every job starts with the free inspection.",
-  "h3": "Older Downtown Chimneys",
-  "p-2": "Older brick chimneys near Main Street often need repointing, a new crown or flashing after many winters.",
-  "h3-2": "Wood Fireplaces From The 80s And 90s",
-  "p-3": "Many homes from that era have wood-burning fireplaces. A sweep clears creosote, and the inspection checks the damper, liner and cap.",
-  "h3-3": "Newer Homes",
-  "p-4": "Even new chimneys wear at the top: chase covers, caps and flashing are worth checking every few years."
  }
 }
