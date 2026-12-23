@@ -1,0 +1,66 @@
+{
+ "title": "Gas Fireplace Won't Light Or Stay Lit? Causes | Northmark",
+ "description": "Why a gas fireplace won't light or keeps going out: the valve, batteries, a dirty pilot, the thermocouple and a blocked vent. What to check and when to call.",
+ "url_slug": "gas-fireplace-wont-light",
+ "published": true,
+ "order": 0,
+ "date": "2026-12-20",
+ "tag": "Guide · Gas fireplaces",
+ "short_title": "Gas fireplace won't light",
+ "h1": "Gas Fireplace Won't Light Or Stay Lit: Common Causes",
+ "lead": "A gas fireplace that clicks and does nothing, lights for a minute and goes out, or has a pilot that won't stay on is one of the most common winter fireplace problems. Some causes take a minute to check yourself. Others need a technician.",
+ "hero": {
+  "src": "/g-08.jpg",
+  "alt": "Gas fireplace in a Markham home"
+ },
+ "hero_caption": "A gas fireplace in a Markham home. Most no-light problems start at the switch, the pilot or the vent.",
+ "service": "fireplace",
+ "related": [
+  "fireplace",
+  "inspection",
+  "liners"
+ ],
+ "sections": [
+  {
+   "h2": "First: if you smell gas",
+   "body": "<p>Do not try to light the fireplace, do not use switches or phones inside, and get everyone out of the house. Call 911 or your gas utility's emergency line from outside. Everything below is for a fireplace that simply won't light, with no gas smell.</p>"
+  },
+  {
+   "h2": "The simple things to check",
+   "body": "<ul><li><b>The gas valve.</b> There is usually a shut-off valve near the fireplace or behind the lower grille. It may have been turned off over the summer.</li><li><b>The wall switch and remote.</b> Many fireplaces run on a wall switch, a remote and a receiver. Dead batteries in the remote or the receiver are a very common cause.</li><li><b>The power.</b> Units with electronic ignition or a blower need power. Check the outlet and the breaker.</li><li><b>The control knob.</b> On a standing-pilot unit it has to be on PILOT to light the pilot, then turned to ON.</li></ul><p>Follow the lighting instructions printed on the label inside the fireplace, usually behind the lower panel. If it still won't light after one or two tries, stop.</p>"
+  },
+  {
+   "h2": "The pilot lights, then goes out",
+   "body": "<p>This usually points to the thermocouple or thermopile, the small sensor that sits in the pilot flame and tells the gas valve it is safe to stay open. If it is worn, dirty or out of position, the valve shuts off as soon as you let go of the knob. A pilot flame that is weak, yellow or not touching the sensor does the same thing.</p><p>These parts are inexpensive, but they sit right at the gas valve, so cleaning, adjusting or replacing them is a job for a technician, not a weekend project.</p>"
+  },
+  {
+   "h2": "It lights, then shuts off after a few minutes",
+   "body": "<p>A fireplace that runs and then shuts itself off can be a safety system doing its job. Many units have a sensor that shuts the gas off if exhaust is not leaving properly. A blocked or damaged vent, a bird's nest, snow and ice over the outside termination, or a disconnected vent pipe can all cause it. Do not keep relighting it: have the vent checked first. See <a href=\"/chimney-liner-toronto\">chimney liners</a> for fireplaces that vent up an old masonry chimney.</p>"
+  },
+  {
+   "h2": "Signs it needs a service, not just a relight",
+   "body": "<ul><li>A yellow, tall or lazy flame instead of a crisp blue one</li><li>Soot or a white film building up on the glass</li><li>A smell of exhaust in the room</li><li>The carbon monoxide alarm going off</li><li>The glass door loose, cracked or not sealing</li></ul><p>If the carbon monoxide alarm sounds, get everyone outside and call 911.</p>"
+  },
+  {
+   "h2": "What we do on a visit",
+   "body": "<p>We look at the pilot assembly, the flame, the glass and its seal, and the venting, inside and out, and send you photos of anything worn or unsafe. You get the price before any work starts. See <a href=\"/fireplace-repair-toronto\">fireplace repair</a>, and if the old burner is past saving, <a href=\"/gas-fireplace-burner-installation\">how we replaced one in an existing fireplace</a>.</p><p>We work every day, {{site.hours}}, weekends included, across Toronto and the GTA, from <a href=\"/chimney-services-mississauga\">Mississauga</a> and <a href=\"/chimney-services-oakville\">Oakville</a> to <a href=\"/chimney-services-scarborough\">Scarborough</a> and <a href=\"/chimney-services-pickering\">Pickering</a>, and north to <a href=\"/chimney-services-vaughan\">Vaughan</a>, <a href=\"/chimney-services-richmond-hill\">Richmond Hill</a> and <a href=\"/chimney-services-markham\">Markham</a>. The inspection is free, with photos and the price in writing before any work.</p>"
+  }
+ ],
+ "faq_heading": "Gas Fireplace Questions",
+ "faq": [
+  {
+   "q": "Why does my gas fireplace click but not light?",
+   "a": "The igniter is sparking but no gas is reaching it, or the pilot is not catching. Check that the gas valve is open and the remote and receiver have fresh batteries. If it still only clicks, the pilot assembly needs cleaning or a part needs replacing."
+  },
+  {
+   "q": "Is it safe to keep relighting the pilot?",
+   "a": "Try once or twice following the instructions on the unit. If it keeps going out, stop and have it checked, especially if the fireplace shuts off by itself after running for a few minutes. That can mean exhaust is not venting properly."
+  },
+  {
+   "q": "How often should a gas fireplace be serviced?",
+   "a": "Once a year, ideally before the heating season. The vent, the pilot and the glass seal all wear over time, and a yearly check catches problems before the fireplace stops working on a cold night."
+  }
+ ],
+ "cta_heading": "Gas Fireplace Not Working? We Can Look At It",
+ "cta_lead": "Book a visit. We check the pilot, the flame and the vent, send photos, and give you the price before any work."
+}

@@ -1,0 +1,62 @@
+{
+ "title": "Chimney Fire: Warning Signs And What To Do | Northmark",
+ "description": "How to recognise a chimney fire, what to do right away, the signs of a past fire you never noticed, and why the chimney needs an inspection before you use it again.",
+ "url_slug": "chimney-fire-signs-what-to-do",
+ "published": true,
+ "order": 0,
+ "date": "2026-12-20",
+ "tag": "Guide · Safety",
+ "short_title": "Chimney fire: signs and what to do",
+ "h1": "Chimney Fire: Warning Signs And What To Do",
+ "lead": "Most chimney fires start with creosote, the tar-like residue that builds up inside the flue. Some are loud and obvious. Many burn quietly and are only found later, at an inspection. Here is how to tell, and what to do.",
+ "hero": {
+  "src": "/ba-cleaning-before.jpg",
+  "alt": "Fireplace and flue before a chimney sweep, with soot and creosote on the walls"
+ },
+ "hero_caption": "Soot and creosote before a sweep. This residue is the fuel for most chimney fires.",
+ "service": "cleaning",
+ "related": [
+  "cleaning",
+  "inspection",
+  "liners"
+ ],
+ "sections": [
+  {
+   "h2": "Signs a chimney fire is happening",
+   "body": "<ul><li>A loud roaring or rumbling sound, often compared to a train or a low-flying plane</li><li>Thick, dark smoke pouring from the top of the chimney</li><li>Flames or sparks shooting out of the top</li><li>A strong, hot smell, and walls or the chimney breast that feel unusually hot</li><li>Popping or cracking noises from inside the chimney</li></ul>"
+  },
+  {
+   "h2": "What to do right now",
+   "body": "<ol><li><b>Get everyone out of the house</b>, including pets.</li><li><b>Call 911</b> from outside.</li><li>If you can do it on your way out without risk, close the fireplace glass doors or screen. Do not stay inside to deal with it.</li><li>Do not throw water into the fireplace. The sudden temperature change can crack the firebox and the flue.</li></ol><p>Let the fire department check the roof, the attic and the walls around the chimney, where the fire can spread.</p>"
+  },
+  {
+   "h2": "The quiet kind you never noticed",
+   "body": "<p>A slow-burning chimney fire may not make enough noise or smoke to notice, but it still reaches temperatures that crack clay flue tiles and mortar. Signs one has already happened include:</p><ul><li>Puffy, honeycomb-like creosote in the flue or on the smoke shelf</li><li>A warped damper or metal parts that look discoloured</li><li>Cracked or missing flue tiles, or pieces of tile in the firebox</li><li>Heat-damaged or discoloured roofing or a cracked chimney cap</li><li>Creosote flakes on the roof or the ground around the house</li></ul><p>Read more in <a href=\"/guides/creosote-explained\">creosote explained</a>.</p>"
+  },
+  {
+   "h2": "After a chimney fire",
+   "body": "<p>Do not use the fireplace again until the chimney has been inspected. A fire can crack the liner and leave gaps that let heat and gases reach the wood framing around the chimney, so the next fire is the dangerous one. We inspect with a camera, send you the photos and tell you plainly whether it needs a sweep, a repair or a new <a href=\"/chimney-liner-toronto\">liner</a>. Your home insurer may also want the report.</p>"
+  },
+  {
+   "h2": "How to prevent one",
+   "body": "<ul><li>Have the chimney swept and inspected once a year, and more often if you burn a lot. See <a href=\"/chimney-cleaning-toronto\">chimney cleaning</a>.</li><li>Burn only dry, seasoned hardwood. Wet wood makes far more creosote.</li><li>Give the fire enough air. A smouldering fire with the damper half closed builds creosote fast.</li><li>Never burn wrapping paper, the Christmas tree or garbage. See <a href=\"/guides/holiday-fireplace-safety\">holiday fireplace safety</a>.</li><li>Fit a <a href=\"/chimney-cap-installation-toronto\">chimney cap</a> with a spark screen.</li></ul><p>We work every day, {{site.hours}}, weekends included, across Toronto and the GTA, from <a href=\"/chimney-services-mississauga\">Mississauga</a> and <a href=\"/chimney-services-oakville\">Oakville</a> to <a href=\"/chimney-services-scarborough\">Scarborough</a> and <a href=\"/chimney-services-pickering\">Pickering</a>, and north to <a href=\"/chimney-services-vaughan\">Vaughan</a>, <a href=\"/chimney-services-richmond-hill\">Richmond Hill</a> and <a href=\"/chimney-services-markham\">Markham</a>. The inspection is free, with photos and the price in writing before any work.</p>"
+  }
+ ],
+ "faq_heading": "Chimney Fire Questions",
+ "faq": [
+  {
+   "q": "Can I use the fireplace after a chimney fire?",
+   "a": "Not until the chimney has been inspected. Chimney fires often crack the flue liner, and a cracked liner can let the next fire reach the framing of the house."
+  },
+  {
+   "q": "What causes most chimney fires?",
+   "a": "Creosote. It builds up faster when you burn wet wood, keep the fire smouldering, or go years without a sweep. A yearly sweep removes it before it becomes fuel."
+  },
+  {
+   "q": "Does a gas fireplace have chimney fires?",
+   "a": "Gas does not make creosote, so a classic chimney fire is unlikely. Gas fireplaces still need their vent checked for blockages and damage, because exhaust that cannot get out is a carbon monoxide risk."
+  }
+ ],
+ "cta_heading": "Worried About Your Chimney? Get It Checked",
+ "cta_lead": "Free inspection with camera photos of the flue, and the price in writing before any work. Winter sweep for a standard chimney is {{site.offer_price}}."
+}
