@@ -1,0 +1,58 @@
+{
+ "title": "Water Heater Alone In The Chimney? Liner Guide | Northmark",
+ "description": "Replaced your furnace with a high-efficiency one? The water heater may now vent alone into a chimney that's too big for it. Signs, risks, and how a liner fixes it.",
+ "url_slug": "water-heater-chimney-liner",
+ "published": true,
+ "order": 0,
+ "date": "2026-12-25",
+ "tag": "Guide · Furnace & water heater",
+ "short_title": "Water heater chimney liner",
+ "h1": "Water Heater Alone In The Chimney After A Furnace Upgrade? Why It Needs A Liner",
+ "lead": "Many GTA homes used to vent the furnace and the gas water heater up the same brick chimney. When the old furnace is replaced with a high-efficiency one that vents out the side wall, the water heater is left alone in a chimney built for two. That causes problems most people never see coming.",
+ "hero": {
+  "src": "/svc-liner.jpg",
+  "alt": "Looking down a chimney flue from the top, inside a Toronto chimney"
+ },
+ "hero_caption": "Looking down a flue from the top. A liner sized to the water heater keeps the exhaust warm and moving.",
+ "service": "liners",
+ "related": [
+  "liners",
+  "inspection",
+  "masonry"
+ ],
+ "sections": [
+  {
+   "h2": "What goes wrong",
+   "body": "<p>A chimney is sized for what vents into it. A water heater alone produces much less exhaust than a furnace and water heater together, so the exhaust moves slowly through a flue that is too big for it and cools before it reaches the top. Cool exhaust condenses, and the condensation is acidic.</p><ul><li><b>The chimney may not draw properly</b>, so exhaust can spill back into the basement instead of going up. That is a carbon monoxide risk.</li><li><b>The acidic condensation eats at the mortar and the clay flue tiles</b> from the inside.</li><li><b>Water runs down inside the chimney</b> and shows up as stains, rust or puddles near the base.</li></ul>"
+  },
+  {
+   "h2": "Signs to look for",
+   "body": "<ul><li>The furnace was replaced with a high-efficiency model that has white plastic pipes going out a side wall, and the water heater still vents into the chimney</li><li>Rust or water stains on the water heater's vent connector or at the bottom of the chimney</li><li>Brick or mortar crumbling at the top of the chimney, or white staining on the outside</li><li>Pieces of clay tile or debris at the clean-out door at the base of the chimney</li><li>A carbon monoxide alarm sounding in the basement</li></ul><p>If the carbon monoxide alarm sounds, get everyone outside and call 911.</p>"
+  },
+  {
+   "h2": "The fix: a liner sized to the water heater",
+   "body": "<p>The standard fix is a liner run down the existing chimney and sized to the water heater. A smaller flue keeps the exhaust warm and moving, so the chimney draws properly and the condensation problem stops. We clean and inspect the flue first, fit a stainless liner from the roof, connect it at the appliance and seal the top with a plate and a cap. See <a href=\"/chimney-liner-toronto\">chimney liners</a>.</p><p>Sometimes the better answer is to vent the water heater a different way, for example when it is being replaced anyway. The appliance side of that is a job for a licensed gas technician. The inspection tells you what condition the chimney is in, so you can decide with the full picture.</p>"
+  },
+  {
+   "h2": "Already had the furnace replaced?",
+   "body": "<p>Ask whoever installed it whether the water heater venting was checked. If you are not sure, or the chimney is showing any of the signs above, book an inspection. We look at the flue with a camera, photograph the top of the chimney and the base, and send you the photos with the price in writing.</p><p>We work every day, {{site.hours}}, weekends included, across Toronto and the GTA, from <a href=\"/chimney-services-etobicoke\">Etobicoke</a> and <a href=\"/chimney-services-mississauga\">Mississauga</a> to <a href=\"/chimney-services-scarborough\">Scarborough</a> and <a href=\"/chimney-services-ajax\">Ajax</a>, and north to <a href=\"/chimney-services-north-york\">North York</a>, <a href=\"/chimney-services-thornhill\">Thornhill</a> and <a href=\"/chimney-services-newmarket\">Newmarket</a>. The inspection is free, with photos and the price in writing before any work.</p>"
+  }
+ ],
+ "faq_heading": "Water Heater And Chimney Questions",
+ "faq": [
+  {
+   "q": "Why does my water heater need a liner after a new furnace?",
+   "a": "The chimney was sized for the old furnace and the water heater together. On its own the water heater's exhaust cools in the oversized flue, so the chimney may not draw properly and acidic condensation damages the masonry. A liner sized to the water heater fixes both."
+  },
+  {
+   "q": "How do I know if my water heater vents into the chimney?",
+   "a": "Follow the metal vent pipe from the top of the water heater. If it goes into the brick chimney rather than out through a wall, it vents into the chimney."
+  },
+  {
+   "q": "Is a high-efficiency furnace vented through the chimney?",
+   "a": "Usually not. Most high-efficiency furnaces vent through plastic pipes out a side wall, which is exactly why the water heater ends up alone in the chimney."
+  }
+ ],
+ "cta_heading": "New Furnace? Get The Chimney Checked",
+ "cta_lead": "Camera inspection of the flue, photos of the top and the base, and the price in writing before any work."
+}

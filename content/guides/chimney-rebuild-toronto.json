@@ -1,0 +1,63 @@
+{
+ "title": "Chimney Rebuild Toronto: When You Need One | Northmark",
+ "description": "When a chimney needs a rebuild instead of a repair, partial vs full rebuilds, what the job involves, matching the brick, and the best season for it in Toronto.",
+ "url_slug": "chimney-rebuild-toronto",
+ "published": true,
+ "order": 0,
+ "date": "2026-12-25",
+ "tag": "Guide · Rebuilds",
+ "short_title": "Chimney rebuild",
+ "h1": "Chimney Rebuild In Toronto: When You Need One And What's Involved",
+ "lead": "Most chimneys never need rebuilding. Repointing, a new crown or new flashing fixes the majority of problems. But when the brick itself has failed, patching only buys time. Here is how to tell the difference, and what a rebuild actually involves.",
+ "hero": {
+  "src": "/ba-repairs-after.jpg",
+  "alt": "Brick chimney rebuilt above the roofline in Toronto, with a new crown and cap"
+ },
+ "hero_caption": "A chimney rebuilt above the roofline, with a new crown and cap.",
+ "service": "masonry",
+ "related": [
+  "masonry",
+  "repair",
+  "caps",
+  "flashing"
+ ],
+ "sections": [
+  {
+   "h2": "Signs a chimney needs rebuilding, not repair",
+   "body": "<ul><li><b>A lean.</b> A chimney that is visibly out of plumb, or pulling away from the house, has a structural problem that repointing cannot fix.</li><li><b>Spalling on every face.</b> A few flaking bricks can be replaced one by one. When the faces are coming off all around, the brick has failed.</li><li><b>Bricks loose in the hand</b> near the top, or mortar that crumbles to sand when you touch it.</li><li><b>Large cracks running through the brick</b>, not just along the mortar joints.</li><li><b>Water damage inside</b> that keeps coming back after repairs to the crown and flashing.</li></ul><p>If none of these sound like your chimney, it most likely needs a repair. See <a href=\"/guides/chimney-repair-cost-toronto\">chimney repair cost</a> for what each repair involves.</p>"
+  },
+  {
+   "h2": "Partial or full rebuild",
+   "body": "<p><b>A partial rebuild</b> is the common one in Toronto. The section above the roofline takes the worst of the weather, so that is usually where the brick fails. It is taken down to sound masonry, often at or just below the roofline, and rebuilt from there.</p><p><b>A full rebuild</b> takes the chimney down further, sometimes to the foundation. It is rare, and usually comes down to a chimney that is leaning, cracked through its height, or failing inside the house as well as outside.</p><p>The inspection photographs the chimney from the roof and tells you which one yours needs, with the price for each option in writing.</p>"
+  },
+  {
+   "h2": "What a rebuild involves",
+   "body": "<ol><li><b>Protect the house and the roof</b> around the chimney.</li><li><b>Take the chimney down</b> to sound masonry, by hand, brick by brick.</li><li><b>Rebuild</b> with brick matched as closely as possible to the house, laid in proper mortar.</li><li><b>A new crown</b> with a slope, an overhang and a drip edge, so water runs off instead of soaking in.</li><li><b>A new cap</b>, and new flashing where the chimney meets the roof.</li><li><b>Photos</b> of the finished work and a clean site.</li></ol><p>If the flue liner was damaged, a rebuild is the natural time to fit a new <a href=\"/chimney-liner-toronto\">stainless liner</a>.</p>"
+  },
+  {
+   "h2": "Matching the brick",
+   "body": "<p>A chimney that does not match the house stands out from the street and can cost you at resale. Where the old brick is sound, we clean and reuse it. Where it is not, we look for the closest match in colour, size and texture to the original. Older Toronto homes can be harder to match, so we show you the brick before we start.</p>"
+  },
+  {
+   "h2": "When to do it",
+   "body": "<p>Mortar and concrete need above-freezing temperatures to cure properly, so masonry rebuilds are spring-to-fall work in Toronto. A chimney inspected in winter can be booked for the first suitable weather, with the price fixed when you book. If the chimney is unsafe now, a temporary measure such as a cap or a fireplace you stop using keeps things safe until then.</p><p>See <a href=\"/chimney-masonry-repair-toronto\">masonry and tuckpointing</a> and <a href=\"/guides/winter-chimney-damage-freeze-thaw\">winter chimney damage</a>.</p><p>We work every day, {{site.hours}}, weekends included, across Toronto and the GTA, from <a href=\"/chimney-services-etobicoke\">Etobicoke</a> and <a href=\"/chimney-services-mississauga\">Mississauga</a> to <a href=\"/chimney-services-scarborough\">Scarborough</a> and <a href=\"/chimney-services-ajax\">Ajax</a>, and north to <a href=\"/chimney-services-north-york\">North York</a>, <a href=\"/chimney-services-thornhill\">Thornhill</a> and <a href=\"/chimney-services-newmarket\">Newmarket</a>. The inspection is free, with photos and the price in writing before any work.</p>"
+  }
+ ],
+ "faq_heading": "Chimney Rebuild Questions",
+ "faq": [
+  {
+   "q": "Can a chimney be repaired instead of rebuilt?",
+   "a": "Usually, yes. Most chimneys need repointing, a new crown, a cap or new flashing. A rebuild is for brick that has failed through the structure: a lean, spalling on every face, or bricks loose in the hand."
+  },
+  {
+   "q": "Can you rebuild a chimney in winter?",
+   "a": "Masonry needs above-freezing temperatures to cure, so rebuilds are done from spring to fall. We can inspect in winter and book the work for the first suitable weather."
+  },
+  {
+   "q": "Will the new brick match my house?",
+   "a": "We reuse the old brick where it is sound, and otherwise match colour, size and texture as closely as we can. You see the brick before we start."
+  }
+ ],
+ "cta_heading": "Not Sure If It's Repair Or Rebuild? Find Out",
+ "cta_lead": "Free inspection with photos from the roof, and the price of each option in writing before you decide."
+}

@@ -1,0 +1,58 @@
+{
+ "title": "Cold Draft From The Fireplace? Damper Fixes | Northmark",
+ "description": "Cold air coming down the fireplace in winter usually means a damper that won't close, is warped or rusted, or is missing. How to check it, and the repair options.",
+ "url_slug": "fireplace-damper-cold-draft",
+ "published": true,
+ "order": 0,
+ "date": "2026-12-25",
+ "tag": "Guide · Dampers",
+ "short_title": "Fireplace damper and cold drafts",
+ "h1": "Cold Draft From The Fireplace? Damper Problems And How To Fix Them",
+ "lead": "A fireplace that lets cold air into the room all winter is like a window left open. Most of the time the cause is the damper: the metal plate that is supposed to close the chimney off when you are not using it.",
+ "hero": {
+  "src": "/svc-cleaning.jpg",
+  "alt": "Clean fireplace and hearth after a Northmark visit"
+ },
+ "hero_caption": "When the fire is out, a closed damper should stop the cold coming down the chimney.",
+ "service": "fireplace",
+ "related": [
+  "fireplace",
+  "caps",
+  "inspection"
+ ],
+ "sections": [
+  {
+   "h2": "How to check the damper",
+   "body": "<p>With the fire out and the fireplace cold, open the fireplace doors or screen and look up with a flashlight. You should see a metal plate, usually with a handle or lever, that opens and closes. Close it and hold your hand near the opening. If you still feel cold air or hear the wind, it is not sealing.</p><ul><li><b>It will not close fully</b>: often rust, debris or a bent frame.</li><li><b>It closes but leaves a gap</b>: the plate or the frame is warped from years of heat.</li><li><b>The handle moves but the plate does not</b>: a broken or disconnected mechanism.</li><li><b>There is no damper at all</b>: older fireplaces sometimes never had one, or it rusted away.</li></ul>"
+  },
+  {
+   "h2": "Never light a fire with the damper closed",
+   "body": "<p>A closed or stuck damper sends smoke and carbon monoxide into the room. If you cannot open it fully, do not light the fireplace until it is fixed. See <a href=\"/guides/smoke-coming-into-the-room\">smoke coming into the room</a>.</p>"
+  },
+  {
+   "h2": "The repair options",
+   "body": "<ul><li><b>Repair the existing damper.</b> If the frame is sound, cleaning, freeing and adjusting the plate and the handle can be enough.</li><li><b>Replace the throat damper.</b> If the plate or frame is warped or rusted through, a new damper is fitted in the same place.</li><li><b>Fit a top-sealing damper.</b> A damper mounted at the top of the chimney, closed with a cable from the fireplace. When closed it seals the chimney at the top, so cold air and rain stay out of the whole flue. It is often the best option when the old damper cannot be repaired.</li></ul><p>We look at the damper, the firebox and the flue, send you photos and give you the price for each option in writing. See <a href=\"/fireplace-repair-toronto\">fireplace repair</a>.</p>"
+  },
+  {
+   "h2": "Other causes of a cold fireplace",
+   "body": "<ul><li><b>No chimney cap</b>, so wind blows straight down the flue. A <a href=\"/chimney-cap-installation-toronto\">cap</a> helps.</li><li><b>Glass doors that do not seal</b>, or no doors at all.</li><li><b>A gas fireplace</b> with a damper clamp or vent that needs checking. See <a href=\"/guides/gas-fireplace-wont-light\">gas fireplace problems</a>.</li></ul><p>We work every day, {{site.hours}}, weekends included, across Toronto and the GTA, from <a href=\"/chimney-services-etobicoke\">Etobicoke</a> and <a href=\"/chimney-services-mississauga\">Mississauga</a> to <a href=\"/chimney-services-scarborough\">Scarborough</a> and <a href=\"/chimney-services-ajax\">Ajax</a>, and north to <a href=\"/chimney-services-north-york\">North York</a>, <a href=\"/chimney-services-thornhill\">Thornhill</a> and <a href=\"/chimney-services-newmarket\">Newmarket</a>. The inspection is free, with photos and the price in writing before any work.</p>"
+  }
+ ],
+ "faq_heading": "Damper Questions",
+ "faq": [
+  {
+   "q": "Why is cold air coming from my fireplace?",
+   "a": "Usually because the damper is open, warped, rusted or missing, so cold air comes down the chimney. A chimney with no cap makes it worse on windy days."
+  },
+  {
+   "q": "What is a top-sealing damper?",
+   "a": "A damper fitted at the top of the chimney instead of inside the firebox, opened and closed with a cable. When closed it seals the flue at the top, which keeps out cold air, rain and animals."
+  },
+  {
+   "q": "Can I use my fireplace with a broken damper?",
+   "a": "Only if it is stuck fully open. A damper that is stuck closed or partly closed sends smoke into the room. Have it checked before you light a fire."
+  }
+ ],
+ "cta_heading": "Fireplace Letting The Cold In? We Can Fix That",
+ "cta_lead": "Free inspection of the damper, firebox and flue, with photos and the price for each option in writing."
+}

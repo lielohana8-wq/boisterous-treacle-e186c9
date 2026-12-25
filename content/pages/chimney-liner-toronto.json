@@ -25,7 +25,7 @@
   "h3-3": "A Home Inspection Flagged It",
   "p-4": "We’ll look, photograph it, and tell you what it actually needs.",
   "h3-4": "A New Stove, Insert Or Furnace",
-  "p-5": "A new appliance may need a liner sized to it.",
+  "p-5": "A new appliance may need a liner sized to it. <a href=\"/guides/water-heater-chimney-liner\">New furnace, water heater left in the chimney?</a>",
   "h3-5": "Visible Cracks",
   "p-6": "Seen from the top of the chimney or in inspection photos.",
   "p-7": "Not sure which one you’re seeing? That is what the free inspection is for. <a href=\"#book\">Book it here</a> or call <a href=\"tel:{{site.phone_tel}}\">{{site.phone}}</a>."
